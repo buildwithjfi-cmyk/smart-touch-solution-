@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Phone, CheckCircle2, Award, ChevronRight } from 'lucide-react';
+import { Phone, CheckCircle2, ChevronRight, Search, FileText, ShieldCheck } from 'lucide-react';
 import HeroImage from '@/components/HeroImage';
 import AreaCheckerWidget from '@/components/AreaCheckerWidget';
 import HowWeWork from '@/components/HowWeWork';
@@ -96,84 +96,99 @@ export default function HomePage() {
   ];
 
   const applianceTiles = [
-    { label: 'Washing Machine', icon: 'washer', href: '/services/washing-machine' },
-    { label: 'Refrigerator', icon: 'fridge', href: '/services/refrigerator' },
+    { label: 'Washer', icon: 'washer', href: '/services/washing-machine' },
+    { label: 'Fridge', icon: 'fridge', href: '/services/refrigerator' },
     { label: 'AC', icon: 'ac', href: '/services/ac-service' },
     { label: 'Microwave', icon: 'microwave', href: '/services/microwave' },
     { label: 'Dryer', icon: 'dryer', href: '/services/dryer' },
   ];
 
+  const promises = [
+    { Icon: Search, label: '₹200 inspection' },
+    { Icon: FileText, label: 'Estimate first' },
+    { Icon: ShieldCheck, label: '365-day warranty' },
+  ];
 
   return (
-    <div className="space-y-10 sm:space-y-16 pb-12 sm:pb-16 pt-4 sm:pt-8 bg-white text-stone-900">
-      <JsonLd data={businessSchema} />
-
-      {/* Hero Section */}
-      <section data-track="hero" className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="glass-card rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:px-12 lg:py-10 border border-sky-200 bg-sky-50 relative overflow-hidden lg:flex lg:items-center">
-          {/* Full-bleed background photo on desktop: public/hero.webp */}
+    <div className="space-y-10 sm:space-y-16 pb-12 sm:pb-16 sm:pt-8 bg-white text-stone-900">
+      {/* Hero: mobile first.
+          Phones and tablets: the headline sits on the lower part of the photo over a dark fade;
+          the appliance picker, promises and buttons follow below the photo.
+          Desktop (lg+): the photo fills the card and all the text sits beside the technician.
+          Below lg the wrappers use `contents`, so the photo and headline share one grid cell. */}
+      <section data-track="hero" className="sm:max-w-7xl sm:mx-auto sm:px-6">
+        <div className="relative overflow-hidden grid grid-cols-1 bg-white sm:bg-stone-100 sm:rounded-3xl lg:flex lg:items-center lg:min-h-[540px]">
           <HeroImage />
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10 w-full">
-            {/* Left Content: placed directly on the plain wall area of the photo on desktop */}
-            <div className="lg:col-span-7 xl:col-span-6 space-y-6 lg:space-y-4 text-center lg:text-left">
-              <div className="inline-flex lg:hidden items-center gap-2 bg-sky-100 border border-sky-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold text-sky-900 shadow-xs">
-                <Award className="w-4 h-4 text-sky-700" />
-                <span>Doorstep Appliance Repair in Bangalore</span>
+          {/* Dark fade behind the headline (phones and tablets only) */}
+          <div
+            className="lg:hidden col-start-1 row-start-1 z-[1] pointer-events-none bg-gradient-to-t from-black/85 from-0% via-black/50 via-30% to-transparent to-60%"
+            aria-hidden="true"
+          />
+
+          <div className="contents lg:block lg:relative lg:z-10 lg:w-full lg:px-12 lg:py-10">
+            <div className="contents lg:block lg:max-w-xl lg:space-y-4">
+              <div className="col-start-1 row-start-1 self-end relative z-10 px-4 pb-6 sm:px-10 sm:pb-9 lg:p-0 space-y-2.5 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)] lg:[text-shadow:none]">
+                <p className="text-xs font-bold uppercase tracking-wider text-white/90 lg:text-sky-700">Doorstep repair in Bangalore</p>
+                <h1 className="text-[28px] leading-[1.15] sm:text-5xl font-extrabold text-white lg:text-stone-900 tracking-tight">
+                  Appliance repair <span className="text-sky-300 lg:text-sky-700">at your doorstep</span>
+                </h1>
+                <p className="text-white/90 lg:text-stone-800 lg:font-medium text-base sm:text-lg leading-relaxed">
+                  Our technician comes to your home and repairs it on the spot. No need to carry it anywhere.
+                </p>
               </div>
 
-              <h1 className="text-3xl sm:text-5xl font-black text-stone-900 tracking-tight leading-tight">
-                Appliance Repair <span className="text-amber-700 lg:text-amber-800">At Your Doorstep</span>
-              </h1>
-
-              <p className="text-stone-700 lg:text-stone-800 lg:font-medium text-base sm:text-xl lg:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Our technician comes to your home and repairs it on the spot. No need to carry it anywhere.
-              </p>
-
-              {/* Appliance tiles: 3 + 2 on phones, one row of 5 from sm */}
-              <div className="max-w-2xl mx-auto lg:mx-0 space-y-2.5">
-                <h2 className="text-sm font-bold text-stone-700 lg:text-stone-900">What needs fixing?</h2>
-                <ul className="grid grid-cols-6 sm:grid-cols-5 gap-2.5">
-                  {applianceTiles.map((tile, idx) => (
-                    <li key={tile.href} className={idx < 3 ? 'col-span-2 sm:col-span-1' : 'col-span-3 sm:col-span-1'}>
+              <div className="row-start-2 px-4 pt-5 pb-2 sm:px-10 sm:pt-8 sm:pb-10 lg:p-0 space-y-5 lg:space-y-4">
+              {/* Appliance picker: one row of five round icons, fits a 360px phone without scrolling */}
+              <div className="space-y-2">
+                <h2 className="text-sm font-bold text-stone-900">What needs fixing?</h2>
+                <ul className="grid grid-cols-5 gap-1 sm:gap-3">
+                  {applianceTiles.map((tile) => (
+                    <li key={tile.href}>
                       <Link
                         href={tile.href}
-                        className="flex flex-col items-center justify-center gap-1.5 h-full min-h-[88px] lg:min-h-[72px] p-3 lg:p-2 rounded-2xl bg-white border border-stone-200 shadow-xs lg:shadow-md text-stone-900 hover:border-sky-500 hover:bg-sky-50 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 transition-all"
+                        className="group flex flex-col items-center gap-1.5 py-1 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600"
                       >
-                        <ApplianceIcon name={tile.icon} className="w-10 h-10 lg:w-9 lg:h-9" />
-                        <span className="text-sm lg:text-[13px] font-bold text-center leading-tight">{tile.label}</span>
+                        <span className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-stone-100 sm:bg-white lg:shadow-md flex items-center justify-center group-hover:bg-sky-50 group-active:scale-95 transition-all">
+                          <ApplianceIcon name={tile.icon} className="w-9 h-9 sm:w-10 sm:h-10" />
+                        </span>
+                        <span className="text-[11px] sm:text-[13px] font-semibold text-stone-800 text-center leading-tight">{tile.label}</span>
                       </Link>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              {/* Pricing promise, one compact line */}
-              <ul className="flex flex-wrap justify-center lg:justify-start gap-x-4 gap-y-1.5 text-sm font-semibold lg:font-bold text-stone-700 lg:text-stone-900">
-                <li className="flex items-center gap-1.5"><span aria-hidden="true">🔍</span>₹200 inspection</li>
-                <li className="flex items-center gap-1.5"><span aria-hidden="true">📝</span>Estimate before work</li>
-                <li className="flex items-center gap-1.5"><span aria-hidden="true">🛡️</span>365 days warranty</li>
+              {/* Pricing promise */}
+              <ul className="grid grid-cols-3 gap-2 text-center lg:flex lg:gap-5 lg:text-left">
+                {promises.map(({ Icon, label }) => (
+                  <li key={label} className="flex flex-col lg:flex-row items-center gap-1 lg:gap-1.5 rounded-xl bg-stone-100 lg:bg-transparent px-1 py-2.5 lg:p-0 text-xs sm:text-sm font-semibold text-stone-800 lg:text-stone-900">
+                    <Icon className="w-5 h-5 lg:w-4 lg:h-4 text-sky-700 shrink-0" aria-hidden="true" />
+                    <span className="leading-tight">{label}</span>
+                  </li>
+                ))}
               </ul>
 
-              {/* Primary Call to Actions */}
-              <div className="pt-3 lg:pt-1 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              {/* Calls to action: side by side on phones (the sticky bottom bar repeats them while scrolling) */}
+              <div className="grid grid-cols-2 sm:flex sm:flex-row gap-2.5 sm:gap-4 pt-1">
                 <a
                   href="tel:+919916207964"
-                  className="btn-blue-primary w-full sm:w-auto px-8 py-4 lg:py-3.5 text-base font-extrabold flex items-center justify-center gap-3 shadow-md"
+                  className="btn-blue-primary px-4 sm:px-8 py-3.5 text-sm sm:text-base font-extrabold flex items-center justify-center gap-2"
                 >
-                  <Phone className="w-5 h-5 fill-white" />
-                  <span>Call Hotline: +91 99162 07964</span>
+                  <Phone className="w-5 h-5 fill-white shrink-0" />
+                  <span className="sm:hidden">Call now</span>
+                  <span className="hidden sm:inline">Call +91 99162 07964</span>
                 </a>
-
                 <a
                   href="https://wa.me/919916207964?text=Hi%20Smart%20Touch%20Appliances,%20I%20need%20doorstep%20appliance%20repair"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold px-8 py-4 lg:py-3.5 rounded-full flex items-center justify-center gap-3 text-base shadow-md transition-colors"
+                  className="bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold px-4 sm:px-8 py-3.5 rounded-full flex items-center justify-center gap-2 text-sm sm:text-base transition-colors"
                 >
-                  <WhatsAppIcon className="w-5 h-5" />
-                  <span>WhatsApp Booking</span>
+                  <WhatsAppIcon className="w-5 h-5 shrink-0" />
+                  <span>WhatsApp</span>
                 </a>
+              </div>
               </div>
             </div>
           </div>
@@ -187,31 +202,32 @@ export default function HomePage() {
 
       {/* Main Services Grid: one tappable card per appliance, single column on phones */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-10">
-        <div className="text-center max-w-3xl mx-auto space-y-2">
+        <div className="sm:text-center max-w-3xl sm:mx-auto space-y-1.5 sm:space-y-2">
           <span className="text-xs font-bold text-sky-700 uppercase tracking-wider">Expert Doorstep Solutions</span>
-          <h2 className="text-2xl sm:text-4xl font-black text-stone-900">Doorstep Appliance Repair Services</h2>
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-stone-900">Doorstep Appliance Repair Services</h2>
         </div>
 
-        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
+        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-5">
           {mainServices.map((item) => (
             <li key={item.href}>
               <Link
                 href={item.href}
-                className="group h-full flex flex-col rounded-2xl border border-stone-200 bg-white p-4 sm:p-5 shadow-xs hover:border-sky-600 hover:shadow-md active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 transition-all"
+                className="group h-full flex flex-col rounded-2xl border border-stone-200 bg-white p-3 sm:p-5 hover:border-sky-600 hover:shadow-md active:bg-stone-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 transition-all"
               >
                 <div className="flex items-center gap-3.5">
-                  <span className="w-14 h-14 shrink-0 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center" aria-hidden="true">
+                  <span className="w-14 h-14 shrink-0 rounded-2xl bg-stone-100 flex items-center justify-center" aria-hidden="true">
                     <ApplianceIcon name={item.icon} className="w-10 h-10" />
                   </span>
-                  <div className="min-w-0">
-                    <h3 className="text-lg font-bold text-stone-900 leading-tight">{item.title} Repair</h3>
-                    <p className="text-xs font-semibold text-sky-700 mt-0.5">{item.sub}</p>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-base sm:text-lg font-bold text-stone-900 leading-tight">{item.title} Repair</h3>
+                    <p className="text-xs font-medium text-stone-600 mt-0.5">{item.sub}</p>
                   </div>
+                  <ChevronRight className="sm:hidden w-5 h-5 text-stone-400 shrink-0" aria-hidden="true" />
                 </div>
 
-                <p className="text-stone-700 text-sm leading-relaxed mt-3">{item.desc}</p>
+                <p className="hidden sm:block text-stone-700 text-sm leading-relaxed mt-3">{item.desc}</p>
 
-                <ul className="flex flex-wrap gap-1.5 mt-3" aria-label="Common repairs">
+                <ul className="hidden sm:flex flex-wrap gap-1.5 mt-3" aria-label="Common repairs">
                   {item.highlights.map((feat) => (
                     <li key={feat} className="inline-flex items-center gap-1 rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold text-stone-700">
                       <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" aria-hidden="true" />
@@ -220,7 +236,7 @@ export default function HomePage() {
                   ))}
                 </ul>
 
-                <span className="mt-auto pt-4">
+                <span className="hidden sm:block mt-auto pt-4">
                   <span className="flex items-center justify-between border-t border-stone-200 pt-3 text-sm font-extrabold text-sky-700 group-hover:text-sky-800">
                     View repairs &amp; book
                     <ChevronRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
@@ -231,7 +247,7 @@ export default function HomePage() {
           ))}
 
           {/* Catch-all card: fills the empty slot in the 3-column grid */}
-          <li className="rounded-2xl border border-sky-200 bg-sky-50 p-4 sm:p-5 flex flex-col">
+          <li className="rounded-2xl bg-stone-100 p-4 sm:p-5 flex flex-col">
             <h3 className="text-lg font-bold text-stone-900 leading-tight">Not sure what&apos;s wrong?</h3>
             <p className="text-stone-700 text-sm leading-relaxed mt-2">
               Tell us the appliance and the problem. We&apos;ll send a technician to check it at your home.
@@ -267,6 +283,9 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <AreaCheckerWidget />
       </section>
+
+      {/* Last child so the page's space-y spacing doesn't push the hero down */}
+      <JsonLd data={businessSchema} />
     </div>
   );
 }

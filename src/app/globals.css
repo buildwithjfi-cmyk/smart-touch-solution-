@@ -11,7 +11,7 @@
 body {
   font-family: var(--font-outfit);
   background-color: #FFFFFF;
-  color: #1C1917;
+  color: #171717;
   overflow-x: hidden;
   min-height: 100vh;
 }
@@ -19,8 +19,8 @@ body {
 /* Light & White Glassmorphism & Card Styles */
 .glass-card {
   background: #FFFFFF;
-  border: 1px solid #E7E5E4;
-  box-shadow: 0 4px 20px -2px rgba(28, 25, 23, 0.06);
+  border: 1px solid #E5E5E5;
+  box-shadow: 0 4px 20px -2px rgba(23, 23, 23, 0.06);
 }
 
 .glass-card-hover {
@@ -37,7 +37,7 @@ body {
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid #E7E5E4;
+  border-bottom: 1px solid #E5E5E5;
 }
 
 /* Accent text (flat colour, no gradients) */
@@ -82,10 +82,10 @@ body {
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #FAF9F6;
+  background: #F5F5F5;
 }
 ::-webkit-scrollbar-thumb {
-  background: #CBD5E1;
+  background: #D4D4D4;
   border-radius: 5px;
 }
 ::-webkit-scrollbar-thumb:hover {

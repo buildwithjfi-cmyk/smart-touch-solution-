@@ -1,15 +1,15 @@
-// Duotone appliance drawings (light blue body, blue glass, amber knobs).
+// Duotone appliance drawings (light grey body, red-tinted glass, red details).
 // Inline SVG so they look the same on every device and need no extra downloads.
 const P = {
-  body: '#e0f2fe', // sky-100
-  line: '#075985', // sky-800
-  glass: '#7dd3fc', // sky-300
+  body: '#F5F5F5', // stone-100
+  line: '#2E2E2E', // amber-700 (charcoal)
+  glass: '#F5C7D4', // sky-200 (red tint)
   white: '#ffffff',
-  accent: '#f59e0b', // amber-500
-  air: '#0284c7', // sky-600
-  heat: '#d97706', // amber-600
+  accent: '#A50034', // sky-700 (red)
+  air: '#BD1A4C', // sky-600
+  heat: '#A50034', // sky-700
   led: '#10b981', // emerald-500
-  shade: '#bae6fd', // sky-200
+  shade: '#E5E5E5', // stone-200
 };
 
 const SW = 1.8;

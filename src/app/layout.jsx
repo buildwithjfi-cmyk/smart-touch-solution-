@@ -43,6 +43,15 @@ export const metadata = {
   },
 };
 
+// Phones: tint the browser's address bar with the brand red and draw under the notch
+// (the sticky bottom bar pads itself with env(safe-area-inset-bottom)).
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+  themeColor: '#A50034',
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="scroll-smooth">

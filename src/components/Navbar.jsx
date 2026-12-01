@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Phone, Wrench, Menu, X, ChevronDown, ShieldCheck, MapPin, HelpCircle, HeartHandshake, Award } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
@@ -14,6 +14,24 @@ export default function Navbar() {
     setActiveMobileDropdown(activeMobileDropdown === name ? null : name);
   };
 
+  // While the phone menu is open, stop the page behind it from scrolling.
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = prev; };
+  }, [mobileMenuOpen]);
+
+  const closeMenu = () => setMobileMenuOpen(false);
+
+  const quickAppliances = [
+    { label: 'Washer', icon: 'washer', href: '/services/washing-machine' },
+    { label: 'Fridge', icon: 'fridge', href: '/services/refrigerator' },
+    { label: 'AC', icon: 'ac', href: '/services/ac-service' },
+    { label: 'Microwave', icon: 'microwave', href: '/services/microwave' },
+    { label: 'Dryer', icon: 'dryer', href: '/services/dryer' },
+  ];
+
   const usps = [
     { icon: '🏠', label: 'Doorstep Service' },
     { icon: '🔍', label: '₹200 Inspection' },
@@ -23,9 +41,9 @@ export default function Navbar() {
   return (
     <>
     {/* USP bar: visible on every screen size; scrolls away so only the menu stays pinned */}
-    <div data-track="top_bar" className="bg-sky-800 text-white px-4 py-2">
+    <div data-track="top_bar" className="bg-sky-800 text-white px-4 py-1.5 sm:py-2">
       <div className="max-w-7xl mx-auto flex items-center justify-center lg:justify-between gap-4">
-        <ul className="flex flex-wrap justify-center items-center gap-x-3 sm:gap-x-6 gap-y-1 text-xs sm:text-sm font-semibold" aria-label="Why choose Smart Touch">
+        <ul className="flex flex-wrap justify-center items-center gap-x-3 sm:gap-x-6 gap-y-1 text-[11px] sm:text-sm font-semibold" aria-label="Why choose Smart Touch">
           {usps.map((usp, idx) => (
             <li key={usp.label} className="flex items-center gap-1.5 whitespace-nowrap">
               {idx > 0 && <span className="sm:hidden text-sky-300" aria-hidden="true">•</span>}
@@ -59,7 +77,7 @@ export default function Navbar() {
     <header data-track="menu" className="sticky top-0 z-50 w-full">
 
       {/* Main Navigation Bar */}
-      <nav className="glass-nav py-3 px-4 sm:px-6">
+      <nav className="glass-nav py-2 sm:py-3 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           {/* Logo with Generated Image */}
           <Link href="/" className="flex items-center gap-3 group shrink-0">
@@ -68,13 +86,13 @@ export default function Navbar() {
               alt="Smart Touch Appliances logo"
               width="44"
               height="44"
-              className="w-11 h-11 shrink-0 group-hover:scale-105 transition-transform"
+              className="w-9 h-9 sm:w-11 sm:h-11 shrink-0 group-hover:scale-105 transition-transform"
             />
             <div>
-              <span className="text-xl sm:text-2xl font-black tracking-tight leading-none text-stone-900 flex items-center gap-1">
+              <span className="text-lg sm:text-2xl font-black tracking-tight leading-none text-stone-900 flex items-center gap-1">
                 SMART<span className="text-sky-700">TOUCH</span>
               </span>
-              <span className="block text-[11px] sm:text-xs tracking-wide uppercase font-extrabold text-amber-700 leading-none mt-0">
+              <span className="block text-[10px] sm:text-xs tracking-wide uppercase font-extrabold text-amber-700 leading-none mt-0.5">
                 Appliance Repair & Service
               </span>
             </div>
@@ -232,9 +250,12 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 rounded-lg bg-stone-100 border border-stone-200 text-stone-700 hover:text-stone-900"
-            aria-label="Toggle menu"
+            className="lg:hidden w-11 h-11 flex items-center justify-center rounded-full bg-stone-100 text-stone-800 hover:bg-stone-200 transition-colors"
+            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -242,10 +263,26 @@ export default function Navbar() {
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden mt-4 pt-4 border-t border-stone-200 flex flex-col gap-1.5 px-2">
+          <div
+            id="mobile-menu"
+            className="lg:hidden -mx-4 sm:-mx-6 mt-2 px-4 sm:px-6 pt-4 pb-24 border-t border-stone-200 flex flex-col gap-1 max-h-[calc(100dvh-3.5rem)] overflow-y-auto overscroll-contain bg-white"
+          >
+            <p className="px-3 text-xs font-bold uppercase tracking-wider text-stone-500">What needs fixing?</p>
+            <ul className="grid grid-cols-5 gap-1 pb-3 mb-1 border-b border-stone-200">
+              {quickAppliances.map((a) => (
+                <li key={a.href}>
+                  <Link href={a.href} onClick={closeMenu} className="flex flex-col items-center gap-1 py-2 rounded-xl active:bg-stone-100">
+                    <span className="w-12 h-12 rounded-full bg-stone-100 flex items-center justify-center">
+                      <ApplianceIcon name={a.icon} className="w-8 h-8" />
+                    </span>
+                    <span className="text-[11px] font-semibold text-stone-800">{a.label}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
             <Link 
               href="/" 
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={closeMenu}
               className="text-stone-800 font-semibold px-3 py-3 hover:bg-stone-100 rounded-lg text-base"
             >
               Home
@@ -262,12 +299,12 @@ export default function Navbar() {
               </button>
               {activeMobileDropdown === 'services' && (
                 <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/lg-service-bangalore" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-sky-900 font-extrabold">LG Appliance Repair</Link>
-                  <Link href="/services/washing-machine" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Washing Machine Repair</Link>
-                  <Link href="/services/refrigerator" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Refrigerator Repair</Link>
-                  <Link href="/services/ac-service" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700 hover:text-sky-700">AC Service & Jet Wash</Link>
-                  <Link href="/services/microwave" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Microwave Repair</Link>
-                  <Link href="/services/dryer" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Dryer Repair</Link>
+                  <Link href="/lg-service-bangalore" onClick={closeMenu} className="block px-2 py-3 text-sky-900 font-extrabold">LG Appliance Repair</Link>
+                  <Link href="/services/washing-machine" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Washing Machine Repair</Link>
+                  <Link href="/services/refrigerator" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Refrigerator Repair</Link>
+                  <Link href="/services/ac-service" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">AC Service & Jet Wash</Link>
+                  <Link href="/services/microwave" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Microwave Repair</Link>
+                  <Link href="/services/dryer" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Dryer Repair</Link>
                 </div>
               )}
             </div>
@@ -283,10 +320,10 @@ export default function Navbar() {
               </button>
               {activeMobileDropdown === 'coverage' && (
                 <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/coverage/east-bangalore" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">East Bangalore & IT Corridor</Link>
-                  <Link href="/coverage/south-bangalore" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">South Bangalore Hubs</Link>
-                  <Link href="/coverage/north-bangalore" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">North & Airport Zone</Link>
-                  <Link href="/coverage/west-bangalore" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">West & Central Zone</Link>
+                  <Link href="/coverage/east-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">East Bangalore & IT Corridor</Link>
+                  <Link href="/coverage/south-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">South Bangalore Hubs</Link>
+                  <Link href="/coverage/north-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">North & Airport Zone</Link>
+                  <Link href="/coverage/west-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">West & Central Zone</Link>
                 </div>
               )}
             </div>
@@ -302,8 +339,8 @@ export default function Navbar() {
               </button>
               {activeMobileDropdown === 'about' && (
                 <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/about" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">Company Mission & Story</Link>
-                  <Link href="/about/pricing-policy" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">Pricing & Warranty Policy</Link>
+                  <Link href="/about" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Company Mission & Story</Link>
+                  <Link href="/about/pricing-policy" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Pricing & Warranty Policy</Link>
                 </div>
               )}
             </div>
@@ -319,30 +356,12 @@ export default function Navbar() {
               </button>
               {activeMobileDropdown === 'contact' && (
                 <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/contact/book-technician" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">Book Doorstep Technician</Link>
-                  <Link href="/contact/faq" onClick={() => setMobileMenuOpen(false)} className="block px-2 py-3 text-stone-700">Customer FAQ & Help Desk</Link>
+                  <Link href="/contact/book-technician" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Book Doorstep Technician</Link>
+                  <Link href="/contact/faq" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Customer FAQ & Help Desk</Link>
                 </div>
               )}
             </div>
 
-            <div className="pt-2 flex flex-col gap-2">
-              <a
-                href="tel:+919916207964"
-                className="btn-blue-primary py-3 text-center text-sm flex items-center justify-center gap-2"
-              >
-                <Phone className="w-4 h-4 fill-white" />
-                <span>Call +91 99162 07964</span>
-              </a>
-              <a
-                href="https://wa.me/919916207964?text=Hi%20Smart%20Touch%20Appliances,%20I%20need%20a%20service%20booking"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 text-center text-sm rounded-full flex items-center justify-center gap-2 transition-colors"
-              >
-                <WhatsAppIcon className="w-4 h-4" />
-                <span>WhatsApp Instant Booking</span>
-              </a>
-            </div>
           </div>
         )}
       </nav>

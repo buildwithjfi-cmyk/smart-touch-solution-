@@ -1,6 +1,31 @@
+"use client";
+
+import { useState } from 'react';
 import Link from 'next/link';
-import { Phone, MapPin, ShieldCheck, Clock, Wrench, ChevronRight, HeartHandshake } from 'lucide-react';
+import { Phone, MapPin, ChevronRight, ChevronDown, HeartHandshake } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
+
+// Footer link group: a tap-to-open section on phones, always open from md up.
+function FooterSection({ title, children }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="border-b border-stone-200 md:border-0">
+      <h4 className="text-stone-900 font-bold text-base md:mb-4 md:border-b md:border-stone-200 md:pb-2">
+        <button
+          type="button"
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          className="md:hidden w-full flex items-center justify-between py-4 text-left"
+        >
+          <span>{title}</span>
+          <ChevronDown className={`w-5 h-5 text-stone-500 transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
+        </button>
+        <span className="hidden md:block">{title}</span>
+      </h4>
+      <div className={`${open ? 'block' : 'hidden'} md:block pb-5 md:pb-0`}>{children}</div>
+    </div>
+  );
+}
 
 export default function Footer() {
   const popularAreas = [
@@ -12,42 +37,43 @@ export default function Footer() {
   return (
     <footer className="bg-stone-100 border-t border-stone-200 text-stone-700 text-sm">
       {/* Top Callout Banner */}
-      <div data-track="footer_banner" className="bg-amber-700 py-8 sm:py-10 px-4 sm:px-6 text-white shadow-inner">
+      <div data-track="footer_banner" className="bg-amber-700 py-7 sm:py-10 px-4 sm:px-6 text-white">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 bg-white/20 border border-white/30 px-3.5 py-1 rounded-full text-white text-xs font-bold uppercase tracking-wider mb-2">
               <HeartHandshake className="w-4 h-4" />
               <span>Doorstep Appliance Repair in Bangalore</span>
             </div>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-white">Doorstep Appliance Repair, Right at Your Home</h3>
+            <h3 className="text-xl sm:text-3xl font-extrabold text-white">Doorstep Appliance Repair, Right at Your Home</h3>
             <p className="text-white mt-1 text-sm sm:text-base">₹200 inspection charge • Estimate given before any work • 365 days warranty after repair.</p>
           </div>
 
-          <div className="flex flex-col sm:flex-row w-full lg:w-auto gap-3">
+          <div className="grid grid-cols-2 sm:flex sm:flex-row w-full lg:w-auto gap-2.5 sm:gap-3">
             <a
               href="tel:+919916207964"
-              className="bg-stone-900 hover:bg-stone-800 text-white font-extrabold px-6 py-3.5 rounded-full flex items-center justify-center gap-2 shadow transition-colors text-sm sm:text-base"
+              className="bg-stone-900 hover:bg-stone-800 text-white font-extrabold px-4 sm:px-6 py-3.5 rounded-full flex items-center justify-center gap-2 shadow transition-colors text-sm sm:text-base"
             >
-              <Phone className="w-5 h-5 text-amber-400 fill-amber-400" />
-              <span>Call +91 99162 07964</span>
+              <Phone className="w-5 h-5 text-sky-300 fill-sky-300" />
+              <span className="sm:hidden">Call</span>
+              <span className="hidden sm:inline">Call +91 99162 07964</span>
             </a>
             <a
               href="https://wa.me/919916207964?text=Hi%20Smart%20Touch%20Appliances,%20I%20need%20assistance"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold px-6 py-3.5 rounded-full flex items-center justify-center gap-2 shadow transition-colors text-sm sm:text-base"
+              className="bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold px-4 sm:px-6 py-3.5 rounded-full flex items-center justify-center gap-2 shadow transition-colors text-sm sm:text-base"
             >
               <WhatsAppIcon className="w-5 h-5" />
-              <span>WhatsApp Us</span>
+              <span>WhatsApp</span>
             </a>
           </div>
         </div>
       </div>
 
       {/* Main Footer Links */}
-      <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+      <div className="max-w-7xl mx-auto py-8 md:py-12 px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 md:gap-8">
         {/* Brand Summary */}
-        <div className="lg:col-span-2 space-y-4">
+        <div className="lg:col-span-2 space-y-4 pb-6 md:pb-0 border-b border-stone-200 md:border-0">
           <div className="flex items-center gap-3">
             <img
               src="/logo.svg"
@@ -82,8 +108,7 @@ export default function Footer() {
         </div>
 
         {/* Quick Links */}
-        <div>
-          <h4 className="text-stone-900 font-bold text-base mb-4 border-b border-stone-200 pb-2">Quick Navigation</h4>
+        <FooterSection title="Quick Navigation">
           <ul className="space-y-2.5 text-sm">
             <li>
               <Link href="/" className="hover:text-amber-700 transition-colors flex items-center gap-1.5">
@@ -116,11 +141,10 @@ export default function Footer() {
               </Link>
             </li>
           </ul>
-        </div>
+        </FooterSection>
 
         {/* Repair Services */}
-        <div>
-          <h4 className="text-stone-900 font-bold text-base mb-4 border-b border-stone-200 pb-2">Repairs Covered</h4>
+        <FooterSection title="Repairs Covered">
           <ul className="space-y-2.5 text-sm">
             <li className="hover:text-amber-700 transition-colors">Washing Machine Repair</li>
             <li className="hover:text-amber-700 transition-colors">Front Load & Top Load Service</li>
@@ -132,11 +156,10 @@ export default function Footer() {
             <li className="hover:text-amber-700 transition-colors">Dryer & Washer Dryer Repair</li>
             <li className="hover:text-amber-700 transition-colors">Water Purifier & Dishwasher</li>
           </ul>
-        </div>
+        </FooterSection>
 
         {/* Popular Service Areas */}
-        <div>
-          <h4 className="text-stone-900 font-bold text-base mb-4 border-b border-stone-200 pb-2">Top Service Zones</h4>
+        <FooterSection title="Top Service Zones">
           <div className="flex flex-wrap gap-1.5 text-xs">
             {popularAreas.map((area) => (
               <Link
@@ -149,11 +172,11 @@ export default function Footer() {
             ))}
           </div>
           <p className="text-[11px] text-stone-600 mt-3">and other areas across Bangalore.</p>
-        </div>
+        </FooterSection>
       </div>
 
       {/* Copyright Bar */}
-      <div className="border-t border-stone-200 bg-stone-200/60 pt-6 pb-24 sm:pb-6 px-4 text-center text-xs text-stone-700">
+      <div className="border-t border-stone-200 bg-stone-200/60 py-6 px-4 text-center text-xs text-stone-700">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
           <p>© {new Date().getFullYear()} Smart Touch Appliances (www.smarttouchappliances.com). All rights reserved.</p>
           <p className="text-stone-700">Doorstep Service • Inspect • Estimate • Repair</p>

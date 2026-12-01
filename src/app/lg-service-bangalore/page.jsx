@@ -6,7 +6,8 @@ import ApplianceIcon from '@/components/ApplianceIcon';
 import JsonLd from '@/components/JsonLd';
 
 // LG appliance repair by Smart Touch Appliances, an independent repair service.
-// Keep this page clearly Smart Touch branded: no LG logos, colours, phone numbers or "service centre" claims.
+// The site uses an LG-style red palette by the owner's choice, so keep the independent / not-affiliated
+// wording prominent: no LG logos, phone numbers or "service centre" claims.
 
 const appliances = [
   {
@@ -174,7 +175,7 @@ export default function LGServiceBangalorePage() {
         <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {errorCodes.map(({ code, meaning }) => (
             <div key={code} className="flex items-start gap-3 rounded-xl border border-stone-200 bg-white p-4">
-              <dt className="w-12 h-12 shrink-0 rounded-lg bg-stone-900 text-amber-300 font-mono font-extrabold text-lg flex items-center justify-center">
+              <dt className="w-12 h-12 shrink-0 rounded-lg bg-stone-900 text-sky-300 font-mono font-extrabold text-lg flex items-center justify-center">
                 {code}
               </dt>
               <dd className="text-sm text-stone-700 leading-relaxed self-center">{meaning}</dd>

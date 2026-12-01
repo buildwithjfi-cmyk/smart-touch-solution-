@@ -8,8 +8,8 @@ const RESUME_AFTER_MS = 8000;   // wait after the visitor touches it before movi
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 
 // Small line illustrations for each step. Outlines use the card's soft tone;
-// one detail per drawing uses orange so it reads at a glance.
-const ACCENT = '#F97316';
+// one detail per drawing uses red so it reads at a glance.
+const ACCENT = '#A50034';
 
 function StepArt({ name }) {
   const common = {
