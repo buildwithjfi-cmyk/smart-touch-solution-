@@ -11,7 +11,7 @@ import JsonLd from '@/components/JsonLd';
 export const metadata = {
   alternates: { canonical: '/' },
   title: 'Smart Touch Appliances | Doorstep Appliance Repair Bangalore',
-  description: 'Doorstep repair for Washing Machines, Fridges, ACs, Microwaves & Dryers in Bangalore. ₹200 inspection, estimate before work & 365 days warranty after repair. Call +91 99162 07964.',
+  description: 'Doorstep repair for Washing Machines, Fridges, ACs, Microwaves & Dryers in Bangalore. ₹199 inspection, estimate before work & 365 days warranty after repair. Call +91 99162 07964.',
 };
 
 const SITE = 'https://www.smarttouchappliances.com';
@@ -27,7 +27,7 @@ const businessSchema = {
   image: `${SITE}/hero.webp`,
   telephone: '+91-99162-07964',
   priceRange: '₹₹',
-  description: 'Doorstep repair for washing machines, refrigerators, ACs, microwaves and dryers across Bangalore. ₹200 inspection, estimate before work and 365 days warranty after repair.',
+  description: 'Doorstep repair for washing machines, refrigerators, ACs, microwaves and dryers across Bangalore. ₹199 inspection, estimate before work and 365 days warranty after repair.',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Bengaluru',
@@ -104,7 +104,7 @@ export default function HomePage() {
   ];
 
   const promises = [
-    { Icon: Search, label: '₹200 inspection' },
+    { Icon: Search, label: '₹199 inspection' },
     { Icon: FileText, label: 'Estimate first' },
     { Icon: ShieldCheck, label: '365-day warranty' },
   ];
@@ -169,15 +169,14 @@ export default function HomePage() {
                 ))}
               </ul>
 
-              {/* Calls to action: side by side on phones (the sticky bottom bar repeats them while scrolling) */}
-              <div className="grid grid-cols-2 sm:flex sm:flex-row gap-2.5 sm:gap-4 pt-1">
+              {/* Calls to action: desktop only. Phones and tablets have the sticky Call/WhatsApp bottom bar. */}
+              <div className="hidden lg:flex flex-row gap-4 pt-1">
                 <a
                   href="tel:+919916207964"
                   className="btn-blue-primary px-4 sm:px-8 py-3.5 text-sm sm:text-base font-extrabold flex items-center justify-center gap-2"
                 >
                   <Phone className="w-5 h-5 fill-white shrink-0" />
-                  <span className="sm:hidden">Call now</span>
-                  <span className="hidden sm:inline">Call +91 99162 07964</span>
+                  <span>Call +91 99162 07964</span>
                 </a>
                 <a
                   href="https://wa.me/919916207964?text=Hi%20Smart%20Touch%20Appliances,%20I%20need%20doorstep%20appliance%20repair"

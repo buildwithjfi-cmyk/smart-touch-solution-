@@ -34,19 +34,20 @@ export default function Navbar() {
 
   const usps = [
     { icon: '🏠', label: 'Doorstep Service' },
-    { icon: '🔍', label: '₹200 Inspection' },
+    { icon: '🔍', label: '₹199 Inspection' },
     { icon: '🛡️', label: '365 Days Warranty' },
   ];
 
   return (
     <>
     {/* USP bar: visible on every screen size; scrolls away so only the menu stays pinned */}
-    <div data-track="top_bar" className="bg-sky-800 text-white px-4 py-1.5 sm:py-2">
+    {/* Top bar in LG grey (#6B6B6B); white text is 5.3:1 contrast */}
+    <div data-track="top_bar" className="bg-[#6B6B6B] text-white px-4 py-1.5 sm:py-2">
       <div className="max-w-7xl mx-auto flex items-center justify-center lg:justify-between gap-4">
         <ul className="flex flex-wrap justify-center items-center gap-x-3 sm:gap-x-6 gap-y-1 text-[11px] sm:text-sm font-semibold" aria-label="Why choose Smart Touch">
           {usps.map((usp, idx) => (
             <li key={usp.label} className="flex items-center gap-1.5 whitespace-nowrap">
-              {idx > 0 && <span className="sm:hidden text-sky-300" aria-hidden="true">•</span>}
+              {idx > 0 && <span className="sm:hidden text-white/60" aria-hidden="true">•</span>}
               <span className="hidden sm:inline" aria-hidden="true">{usp.icon}</span>
               <span>{usp.label}</span>
             </li>

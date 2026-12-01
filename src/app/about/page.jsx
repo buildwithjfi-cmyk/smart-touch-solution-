@@ -5,7 +5,7 @@ import WhatsAppIcon from '@/components/WhatsAppIcon';
 export const metadata = {
   alternates: { canonical: '/about' },
   title: 'About Smart Touch Appliances | Doorstep Appliance Repair in Bangalore',
-  description: 'Learn about Smart Touch Appliances - doorstep home appliance repair in Bangalore. ₹200 inspection, estimate before work, 365 days warranty after repair. Call +91 99162 07964.',
+  description: 'Learn about Smart Touch Appliances - doorstep home appliance repair in Bangalore. ₹199 inspection, estimate before work, 365 days warranty after repair. Call +91 99162 07964.',
 };
 
 export default function AboutPage() {
@@ -56,7 +56,7 @@ export default function AboutPage() {
           <HeartHandshake className="w-8 h-8 text-sky-600" />
           <h3 className="text-xl font-bold text-stone-900">Pricing Policy</h3>
           <p className="text-stone-700 text-sm leading-relaxed">
-            A flat ₹200 inspection charge, and we give you an estimate before taking up any work.
+            A flat ₹199 inspection charge, and we give you an estimate before taking up any work.
           </p>
           <Link href="/about/pricing-policy" className="inline-block text-xs font-bold text-sky-700 hover:underline pt-2">
             Read Pricing Policy →

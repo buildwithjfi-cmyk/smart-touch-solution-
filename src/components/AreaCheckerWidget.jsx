@@ -98,7 +98,7 @@ export default function AreaCheckerWidget() {
                 </h4>
                 <div className="flex flex-wrap items-center gap-4 text-xs text-stone-700 mt-1">
                   <span className="bg-emerald-200 text-emerald-900 px-2 py-0.5 rounded font-bold">
-                    Inspection ₹200
+                    Inspection ₹199
                   </span>
                 </div>
               </div>

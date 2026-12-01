@@ -62,7 +62,7 @@ const errorCodes = [
 const faqs = [
   {
     q: 'Are you an LG authorised service centre?',
-    a: 'No. Smart Touch Appliances is an independent repair service and is not affiliated with or authorised by LG Electronics. Our technicians repair LG appliances at your home with a ₹200 inspection charge, an estimate before any work, and a 365-day warranty on our repair.',
+    a: 'No. Smart Touch Appliances is an independent repair service and is not affiliated with or authorised by LG Electronics. Our technicians repair LG appliances at your home with a ₹199 inspection charge, an estimate before any work, and a 365-day warranty on our repair.',
   },
   {
     q: 'My LG appliance is still under LG warranty. Should I call you?',
@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     q: 'How much does an LG repair cost?',
-    a: 'The inspection visit is a flat ₹200. After finding the fault, the technician gives you an estimate for the repair before any work begins.',
+    a: 'The inspection visit is a flat ₹199. After finding the fault, the technician gives you an estimate for the repair before any work begins.',
   },
 ];
 
@@ -107,7 +107,7 @@ export default function LGServiceBangalorePage() {
               Our technicians repair LG washing machines, fridges, ACs, microwaves and dryers at your home.
             </p>
             <ul className="flex flex-wrap justify-center gap-x-4 gap-y-1.5 text-sm font-semibold text-stone-700">
-              <li className="flex items-center gap-1.5"><span aria-hidden="true">🔍</span>₹200 inspection</li>
+              <li className="flex items-center gap-1.5"><span aria-hidden="true">🔍</span>₹199 inspection</li>
               <li className="flex items-center gap-1.5"><span aria-hidden="true">📝</span>Estimate before work</li>
               <li className="flex items-center gap-1.5"><span aria-hidden="true">🛡️</span>365 days warranty</li>
             </ul>

@@ -8,11 +8,11 @@ export const metadata = {
     google: 'd5WM0TMV5dLLNwDIT2Lr0sbcSJd0n7_kNUl5UUy3XnY',
   },
   title: 'Smart Touch Appliances | Home Appliance Repair Bangalore',
-  description: 'Smart Touch Appliances provides doorstep washing machine, fridge, AC, microwave and dryer repair services across Bangalore. ₹200 inspection charge, estimate before work, and 365 days warranty after repair. Call +91 99162 07964.',
+  description: 'Smart Touch Appliances provides doorstep washing machine, fridge, AC, microwave and dryer repair services across Bangalore. ₹199 inspection charge, estimate before work, and 365 days warranty after repair. Call +91 99162 07964.',
   keywords: 'Smart Touch Appliances, washing machine repair bangalore, fridge repair bangalore, AC repair bangalore, microwave repair bangalore, dryer repair bangalore, appliance repair bangalore, smarttouchappliances.com',
   openGraph: {
     title: 'Smart Touch Appliances - Bangalore Home Appliance Solutions',
-    description: 'Doorstep Washing Machine, Fridge, AC, Microwave & Dryer Repair in Bangalore. ₹200 inspection, estimate before work, 365 days warranty after repair. Call +91 99162 07964.',
+    description: 'Doorstep Washing Machine, Fridge, AC, Microwave & Dryer Repair in Bangalore. ₹199 inspection, estimate before work, 365 days warranty after repair. Call +91 99162 07964.',
     url: 'https://www.smarttouchappliances.com',
     siteName: 'Smart Touch Appliances',
     images: [
@@ -30,7 +30,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Smart Touch Appliances - Bangalore Home Appliance Solutions',
-    description: 'Doorstep Washing Machine, Fridge, AC, Microwave & Dryer Repair in Bangalore. ₹200 inspection, estimate before work, 365 days warranty after repair. Call +91 99162 07964.',
+    description: 'Doorstep Washing Machine, Fridge, AC, Microwave & Dryer Repair in Bangalore. ₹199 inspection, estimate before work, 365 days warranty after repair. Call +91 99162 07964.',
     images: ['/homepage-whatsapp-image.webp'],
   },
   icons: {

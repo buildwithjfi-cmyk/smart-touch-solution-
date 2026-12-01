@@ -18,7 +18,7 @@ export default function ServicesPage() {
       icon: 'lg',
       models: 'LG Direct Drive • Smart Inverter • Dual Inverter AC • NeoChef',
       desc: 'Independent doorstep repair for LG home appliances. We fix OE, UE, dE and PE error codes, Direct Drive motor noise, and inverter AC and fridge faults.',
-      price: 'Inspection ₹200',
+      price: 'Inspection ₹199',
       warranty: '365 Days Warranty After Repair',
       href: '/lg-service-bangalore',
       highlights: ['Error Code Fixes', 'Direct Drive Motors', 'Inverter Gas Refilling', 'Doorstep Service']
@@ -28,7 +28,7 @@ export default function ServicesPage() {
       icon: 'washer',
       models: 'Front Load • Top Load • Semi-Automatic',
       desc: 'Fix spinning motor failures, water leaks, drum noise, PCB electronics, and door latch locks across LG, Samsung, Bosch, IFB, and Siemens machines.',
-      price: 'Inspection ₹200',
+      price: 'Inspection ₹199',
       warranty: '365 Days Warranty After Repair',
       href: '/services/washing-machine',
       highlights: ['Motor & Bearing Replacement', 'Water Leakage & Gasket Seal', 'PCB Circuit Board Repairs', 'Deep Drum Descaling']
@@ -38,7 +38,7 @@ export default function ServicesPage() {
       icon: 'fridge',
       models: 'Single Door • Frost Free • Side-by-Side Inverter',
       desc: 'Doorstep repair for cooling loss, continuous running, compressor clicking, thermostat defects, and gas refilling.',
-      price: 'Inspection ₹200',
+      price: 'Inspection ₹199',
       warranty: '365 Days Warranty After Repair',
       href: '/services/refrigerator',
       highlights: ['Inverter Compressor Overhaul', 'R600a / R134a Gas Recharge', 'Defrost Timer & Thermostat Fix', 'Door Rubber Seal Replacement']
@@ -48,7 +48,7 @@ export default function ServicesPage() {
       icon: 'ac',
       models: 'Split AC • Window AC • Inverter PCB',
       desc: 'High-pressure foam jet wash, Freon gas leak soldering, inverter motherboard repair, and water dripping fixes for better cooling.',
-      price: 'Inspection ₹200',
+      price: 'Inspection ₹199',
       warranty: '365 Days Warranty After Repair',
       href: '/services/ac-service',
       highlights: ['High-Pressure Jet Wash', 'Gas Leak Testing & Refill', 'Inverter PCB Module Repairs', 'Copper Pipe Brazing & Insulation']
@@ -58,7 +58,7 @@ export default function ServicesPage() {
       icon: 'microwave',
       models: 'Solo • Grill • Convection Ovens',
       desc: 'Fix magnetron heating failures, touch panel button issues, internal sparks, and turntable motor problems.',
-      price: 'Inspection ₹200',
+      price: 'Inspection ₹199',
       warranty: '365 Days Warranty After Repair',
       href: '/services/microwave',
       highlights: ['Magnetron Heating Replacement', 'Touchpad Membrane Fix', 'Sparking Mica Sheet Replacement', 'Turntable Motor Fix']
@@ -68,7 +68,7 @@ export default function ServicesPage() {
       icon: 'dryer',
       models: 'Clothes Dryers • Washer Dryers',
       desc: 'Fix dryers that do not heat, drums that do not turn, loud noise, long drying times, and error codes.',
-      price: 'Inspection ₹200',
+      price: 'Inspection ₹199',
       warranty: '365 Days Warranty After Repair',
       href: '/services/dryer',
       highlights: ['Heating Element & Sensor Fix', 'Drum Belt & Roller Replacement', 'Motor & Noise Repair', 'Washer Dryer Combo Repair']

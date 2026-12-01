@@ -5,8 +5,8 @@ const promises = [
   {
     icon: Search,
     label: 'Step 1',
-    title: '₹200 Inspection Charge',
-    desc: 'Our technician visits your home and inspects the appliance to find the exact fault. A flat inspection charge of ₹200 applies.',
+    title: '₹199 Inspection Charge',
+    desc: 'Our technician visits your home and inspects the appliance to find the exact fault. A flat inspection charge of ₹199 applies.',
   },
   {
     icon: ClipboardCheck,

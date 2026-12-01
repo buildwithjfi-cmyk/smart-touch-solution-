@@ -131,7 +131,7 @@ const steps = [
     art: 'inspect',
     icon: Home,
     title: 'Doorstep Inspection',
-    desc: 'Our technician visits your home and finds the fault. Inspection charge: ₹200.',
+    desc: 'Our technician visits your home and finds the fault. Inspection charge: ₹199.',
   },
   {
     art: 'estimate',
