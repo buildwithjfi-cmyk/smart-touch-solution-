@@ -122,18 +122,18 @@ export default function HomePage() {
 
           {/* Dark fade behind the headline (phones and tablets only) */}
           <div
-            className="lg:hidden col-start-1 row-start-1 z-[1] pointer-events-none bg-gradient-to-t from-black/85 from-0% via-black/50 via-30% to-transparent to-60%"
+            className="lg:hidden col-start-1 row-start-1 z-[1] pointer-events-none bg-gradient-to-t from-black/90 from-0% via-black/65 via-45% to-black/0 to-85%"
             aria-hidden="true"
           />
 
           <div className="contents lg:block lg:relative lg:z-10 lg:w-full lg:px-12 lg:py-10">
             <div className="contents lg:block lg:max-w-xl lg:space-y-4">
-              <div className="col-start-1 row-start-1 self-end relative z-10 px-4 pb-5 sm:px-10 sm:pb-9 sm:max-w-[34rem] lg:max-w-none lg:p-0 space-y-2 sm:space-y-2.5 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)] lg:[text-shadow:none]">
-                <p className="text-xs font-bold uppercase tracking-wider text-white/90 lg:text-sky-700">Doorstep repair in Bangalore</p>
+              <div className="col-start-1 row-start-1 self-end relative z-10 px-4 pb-5 sm:px-10 sm:pb-9 sm:max-w-[34rem] lg:max-w-none lg:p-0 space-y-2 sm:space-y-2.5 [text-shadow:0_1px_2px_rgba(0,0,0,0.6),0_2px_12px_rgba(0,0,0,0.35)] lg:[text-shadow:none]">
+                <p className="inline-block rounded-full bg-sky-700 px-2.5 py-1 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-white [text-shadow:none] lg:bg-transparent lg:p-0 lg:text-sky-700">Doorstep repair in Bangalore</p>
                 <h1 className="text-[28px] leading-[1.15] sm:text-5xl font-extrabold text-white lg:text-stone-900 tracking-tight">
-                  Appliance repair <span className="text-sky-300 lg:text-sky-700">at your doorstep</span>
+                  Appliance repair <span className="text-sky-200 lg:text-sky-700">at your doorstep</span>
                 </h1>
-                <p className="text-white/90 lg:text-stone-800 lg:font-medium text-[15px] sm:text-lg leading-snug sm:leading-relaxed">
+                <p className="text-white font-medium lg:text-stone-800 text-[15px] sm:text-lg leading-snug sm:leading-relaxed">
                   Our technician comes to your home and repairs it on the spot.<span className="hidden sm:inline"> No need to carry it anywhere.</span>
                 </p>
               </div>
