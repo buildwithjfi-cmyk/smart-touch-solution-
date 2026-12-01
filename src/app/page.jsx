@@ -128,13 +128,13 @@ export default function HomePage() {
 
           <div className="contents lg:block lg:relative lg:z-10 lg:w-full lg:px-12 lg:py-10">
             <div className="contents lg:block lg:max-w-xl lg:space-y-4">
-              <div className="col-start-1 row-start-1 self-end relative z-10 px-4 pb-6 sm:px-10 sm:pb-9 lg:p-0 space-y-2.5 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)] lg:[text-shadow:none]">
+              <div className="col-start-1 row-start-1 self-end relative z-10 px-4 pb-5 sm:px-10 sm:pb-9 sm:max-w-[34rem] lg:max-w-none lg:p-0 space-y-2 sm:space-y-2.5 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)] lg:[text-shadow:none]">
                 <p className="text-xs font-bold uppercase tracking-wider text-white/90 lg:text-sky-700">Doorstep repair in Bangalore</p>
                 <h1 className="text-[28px] leading-[1.15] sm:text-5xl font-extrabold text-white lg:text-stone-900 tracking-tight">
                   Appliance repair <span className="text-sky-300 lg:text-sky-700">at your doorstep</span>
                 </h1>
-                <p className="text-white/90 lg:text-stone-800 lg:font-medium text-base sm:text-lg leading-relaxed">
-                  Our technician comes to your home and repairs it on the spot. No need to carry it anywhere.
+                <p className="text-white/90 lg:text-stone-800 lg:font-medium text-[15px] sm:text-lg leading-snug sm:leading-relaxed">
+                  Our technician comes to your home and repairs it on the spot.<span className="hidden sm:inline"> No need to carry it anywhere.</span>
                 </p>
               </div>
 

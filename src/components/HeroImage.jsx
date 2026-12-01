@@ -10,7 +10,7 @@ export default function HeroImage({
   alt = 'Technician repairing a front-load washing machine in a home',
 }) {
   return (
-    <div className="relative col-start-1 row-start-1 w-full aspect-[4/5] max-h-[85svh] sm:aspect-[16/9] lg:aspect-auto lg:max-h-none lg:absolute lg:inset-0 z-0 bg-stone-200">
+    <div className="relative col-start-1 row-start-1 w-full aspect-square max-h-[70svh] sm:aspect-[2/1] lg:aspect-auto lg:max-h-none lg:absolute lg:inset-0 z-0 bg-stone-200">
       <picture>
         <source media="(min-width: 640px)" srcSet="/hero.webp" width="1672" height="941" />
         <img
@@ -20,7 +20,7 @@ export default function HeroImage({
           alt={alt}
           fetchPriority="high"
           decoding="async"
-          className="absolute inset-0 w-full h-full object-cover object-[50%_30%] sm:object-center lg:object-[100%_75%]"
+          className="absolute inset-0 w-full h-full object-cover object-[50%_0%] sm:object-[50%_30%] lg:object-[100%_75%]"
         />
       </picture>
     </div>
