@@ -211,6 +211,11 @@ export default function HomePage() {
         </ul>
       </section>
 
+      {/* How We Work */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6">
+        <HowWeWork />
+      </section>
+
       {/* Main Services Grid: one tappable card per appliance, single column on phones */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-10">
         <div className="sm:text-center max-w-3xl sm:mx-auto space-y-1.5 sm:space-y-2">
@@ -257,8 +262,9 @@ export default function HomePage() {
             </li>
           ))}
 
-          {/* Catch-all card: fills the empty slot in the 3-column grid */}
-          <li className="rounded-2xl bg-stone-100 p-4 sm:p-5 flex flex-col">
+          {/* Catch-all card: fills the empty slot in the 3-column desktop grid.
+              Hidden on phones/tablets, where the sticky bottom bar already offers Call/WhatsApp. */}
+          <li className="hidden lg:flex rounded-2xl bg-stone-100 p-5 flex-col">
             <h3 className="text-lg font-bold text-stone-900 leading-tight">Not sure what&apos;s wrong?</h3>
             <p className="text-stone-700 text-sm leading-relaxed mt-2">
               Tell us the appliance and the problem. We&apos;ll send a technician to check it at your home.
@@ -283,11 +289,6 @@ export default function HomePage() {
             </div>
           </li>
         </ul>
-      </section>
-
-      {/* How We Work */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6">
-        <HowWeWork />
       </section>
 
       {/* Locality Coverage Checker Widget */}

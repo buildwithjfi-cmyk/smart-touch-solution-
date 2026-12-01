@@ -379,7 +379,8 @@ export default function HowWeWork() {
         ))}
       </div>
 
-      <div className="flex flex-col sm:flex-row justify-center items-stretch sm:items-center gap-3">
+      {/* Desktop only: phones and tablets have the sticky Call/WhatsApp bottom bar */}
+      <div className="hidden lg:flex flex-row justify-center items-center gap-3">
         <a
           href="tel:+919916207964"
           className="btn-blue-primary w-full sm:w-auto px-8 py-3.5 text-sm font-extrabold flex items-center justify-center gap-2"

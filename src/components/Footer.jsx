@@ -48,7 +48,8 @@ export default function Footer() {
             <p className="text-white mt-1 text-sm sm:text-base">₹199 inspection charge • Estimate given before any work • 365 days warranty after repair.</p>
           </div>
 
-          <div className="grid grid-cols-2 sm:flex sm:flex-row w-full lg:w-auto gap-2.5 sm:gap-3">
+          {/* Desktop only: phones and tablets have the sticky Call/WhatsApp bottom bar */}
+          <div className="hidden lg:flex flex-row w-auto gap-3">
             <a
               href="tel:+919916207964"
               className="bg-stone-900 hover:bg-stone-800 text-white font-extrabold px-4 sm:px-6 py-3.5 rounded-full flex items-center justify-center gap-2 shadow transition-colors text-sm sm:text-base"
