@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Phone, CheckCircle2, ChevronRight, Search, FileText, ShieldCheck } from 'lucide-react';
-import HeroImage from '@/components/HeroImage';
+import HeroCarousel from '@/components/HeroCarousel';
 import AreaCheckerWidget from '@/components/AreaCheckerWidget';
 import HowWeWork from '@/components/HowWeWork';
 import BrandLogos from '@/components/BrandLogos';
@@ -24,7 +24,7 @@ const businessSchema = {
   name: 'Smart Touch Appliances',
   url: SITE,
   logo: `${SITE}/logo.png`,
-  image: `${SITE}/hero.webp`,
+  image: `${SITE}/hero-cover.webp`,
   telephone: '+91-99162-07964',
   priceRange: '₹₹',
   description: 'Doorstep repair for washing machines, refrigerators, ACs, microwaves and dryers across Bangalore. ₹199 inspection, estimate before work and 365 days warranty after repair.',
@@ -118,7 +118,7 @@ export default function HomePage() {
           Below lg the wrappers use `contents`, so the photo and headline share one grid cell. */}
       <section data-track="hero" className="sm:max-w-7xl sm:mx-auto sm:px-6">
         <div className="relative overflow-hidden grid grid-cols-1 bg-white sm:bg-stone-100 sm:rounded-3xl lg:flex lg:items-center lg:min-h-[540px]">
-          <HeroImage />
+          <HeroCarousel />
 
           {/* Dark fade behind the headline (phones and tablets only) */}
           <div
@@ -159,12 +159,12 @@ export default function HomePage() {
                 </ul>
               </div>
 
-              {/* Pricing promise */}
-              <ul className="grid grid-cols-3 gap-2 text-center lg:flex lg:gap-5 lg:text-left">
+              {/* Pricing promise: desktop only here; phones and tablets show it under the brand ticker */}
+              <ul className="hidden lg:flex gap-5">
                 {promises.map(({ Icon, label }) => (
-                  <li key={label} className="flex flex-col lg:flex-row items-center gap-1 lg:gap-1.5 rounded-xl bg-stone-100 lg:bg-transparent px-1 py-2.5 lg:p-0 text-xs sm:text-sm font-semibold text-stone-800 lg:text-stone-900">
-                    <Icon className="w-5 h-5 lg:w-4 lg:h-4 text-sky-700 shrink-0" aria-hidden="true" />
-                    <span className="leading-tight">{label}</span>
+                  <li key={label} className="flex items-center gap-1.5 text-sm font-semibold text-stone-900">
+                    <Icon className="w-4 h-4 text-sky-700 shrink-0" aria-hidden="true" />
+                    <span>{label}</span>
                   </li>
                 ))}
               </ul>
@@ -197,6 +197,18 @@ export default function HomePage() {
       {/* Brands we repair: logo ticker */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <BrandLogos />
+      </section>
+
+      {/* Pricing promise for phones and tablets, right under the brand ticker */}
+      <section className="lg:hidden !mt-6 max-w-7xl mx-auto px-4 sm:px-6" aria-label="Our promise">
+        <ul className="grid grid-cols-3 gap-2 sm:gap-3 text-center">
+          {promises.map(({ Icon, label }) => (
+            <li key={label} className="flex flex-col items-center gap-1 rounded-xl bg-stone-100 px-1 py-3 text-xs sm:text-sm font-semibold text-stone-800">
+              <Icon className="w-5 h-5 text-sky-700 shrink-0" aria-hidden="true" />
+              <span className="leading-tight">{label}</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* Main Services Grid: one tappable card per appliance, single column on phones */}
