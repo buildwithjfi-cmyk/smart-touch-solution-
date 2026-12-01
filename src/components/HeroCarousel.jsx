@@ -15,7 +15,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 // dot or swipes, and never runs for visitors who ask for reduced motion.
 const SLIDES = [
   {
-    mobile: { src: '/hero-cover-mobile.webp', width: 720, height: 614 }, // oven to the man's left shoulder,
+    mobile: { src: '/hero-cover-mobile.webp', width: 720, height: 498 }, // oven to the man's left shoulder,
     wide: { src: '/hero-cover.webp', width: 1774, height: 887 },
     alt: 'Smiling technician giving a thumbs up beside a refrigerator, washing machine, oven and AC',
     position: 'object-center sm:object-[50%_25%] lg:object-[100%_35%]',
@@ -90,7 +90,7 @@ export default function HeroCarousel() {
       role="region"
       aria-roledescription="carousel"
       aria-label="Photos of our technicians at work"
-      className="relative col-start-1 row-start-1 w-full aspect-[720/614] sm:aspect-[2/1] lg:aspect-auto lg:max-h-none lg:absolute lg:inset-0 bg-stone-200 overflow-hidden"
+      className="relative col-start-1 row-start-1 w-full aspect-[720/498] sm:aspect-[2/1] lg:aspect-auto lg:max-h-none lg:absolute lg:inset-0 bg-stone-200 overflow-hidden"
     >
       {SLIDES.map((slide, i) => (
         <div
