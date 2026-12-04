@@ -33,13 +33,15 @@ export const metadata = {
     description: 'Doorstep Washing Machine, Fridge, AC, Microwave & Dryer Repair in Bangalore. ₹199 inspection, estimate before work, 365 days warranty after repair. Call +91 99162 07964.',
     images: ['/homepage-whatsapp-image.webp'],
   },
+  // Favicons use /icon.svg, a bolder version of the logo that stays readable at tab size.
+  // Bump ?v= whenever the icon changes so browsers fetch the new file instead of a cached one.
   icons: {
     icon: [
-      { url: '/logo.svg', type: 'image/svg+xml' },
-      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icon.svg?v=2', type: 'image/svg+xml' },
+      { url: '/favicon.ico?v=2', sizes: 'any' },
     ],
-    shortcut: '/favicon.ico',
-    apple: '/favicon.png',
+    shortcut: '/favicon.ico?v=2',
+    apple: '/favicon.png?v=2',
   },
 };
 
