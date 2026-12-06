@@ -10,8 +10,8 @@ export default function LayoutContent({ children }) {
       <Navbar />
       <main className="flex-grow">{children}</main>
       <Footer />
-      {/* Keeps the end of the footer clear of the sticky Call/WhatsApp bar on phones */}
-      <div className="lg:hidden h-[calc(4rem+env(safe-area-inset-bottom))] bg-[#EBEBEB]" aria-hidden="true" />
+      {/* Lets the end of the footer scroll clear of the floating Call/WhatsApp buttons on phones */}
+      <div className="lg:hidden h-[calc(7.5rem+env(safe-area-inset-bottom))] bg-[#EBEBEB]" aria-hidden="true" />
       <FloatingContactButtons />
     </>
   );
