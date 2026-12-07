@@ -18,6 +18,7 @@ const pages = [
   { path: '/contact/faq', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/about', priority: 0.5, changeFrequency: 'yearly' },
   { path: '/about/pricing-policy', priority: 0.5, changeFrequency: 'yearly' },
+  { path: '/privacy-policy', priority: 0.3, changeFrequency: 'yearly' },
 ];
 
 export default function sitemap() {

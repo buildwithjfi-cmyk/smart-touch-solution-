@@ -12,18 +12,6 @@ const SITE = 'https://www.smarttouchappliances.com';
 const PHONE = '+919916207964';
 const PHONE_LABEL = '+91 99162 07964';
 
-const BRAND_LOGOS = {
-  LG: '/brands/lg.svg',
-  Samsung: '/brands/samsung.svg',
-  Bosch: '/brands/bosch.svg',
-  Panasonic: '/brands/panasonic.svg',
-  Siemens: '/brands/siemens.svg',
-  Hitachi: '/brands/hitachi.svg',
-  Toshiba: '/brands/toshiba.svg',
-  Daikin: '/brands/daikin.svg',
-  Voltas: '/brands/voltas.svg',
-};
-
 const ALL_SERVICES = [
   { label: 'Washing Machine Repair', icon: 'washer', href: '/services/washing-machine', sub: 'Front load • Top load • Semi-automatic' },
   { label: 'Refrigerator Repair', icon: 'fridge', href: '/services/refrigerator', sub: 'Single door • Double door • Side-by-side' },
@@ -70,7 +58,7 @@ export default function ServicePageLayout({
   title,         // h1 before the highlighted "in Bangalore"
   intro,
   types,         // model types covered, e.g. ['Front load', 'Top load']
-  brands,        // brand names; logos used where we have them
+  brands,        // brand names, shown as plain text (no manufacturer logos)
   problems,      // [{ Icon, title, symptom, fix }]
   faqs,          // [{ q, a }]
   whatsappText,
@@ -178,11 +166,7 @@ export default function ServicePageLayout({
                 <ul className="grid grid-cols-3 gap-2">
                   {brands.map((b) => (
                     <li key={b} className="h-11 rounded-lg border border-stone-200 bg-white flex items-center justify-center px-2">
-                      {BRAND_LOGOS[b] ? (
-                        <img src={BRAND_LOGOS[b]} alt={b} className="max-h-5 max-w-full w-auto object-contain" />
-                      ) : (
-                        <span className="text-sm font-black tracking-tight text-[#0055a5]">{b}</span>
-                      )}
+                      <span className="text-sm font-bold tracking-tight text-stone-700">{b}</span>
                     </li>
                   ))}
                 </ul>

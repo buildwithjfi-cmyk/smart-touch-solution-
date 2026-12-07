@@ -9,7 +9,7 @@ import WhatsAppIcon from '@/components/WhatsAppIcon';
 
 // Small line illustrations for each step. Outlines use the card's soft tone;
 // one detail per drawing uses red so it reads at a glance.
-const ACCENT = '#A50034';
+const ACCENT = '#D92D20';
 
 function StepArt({ name }) {
   const common = {

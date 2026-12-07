@@ -3,11 +3,11 @@
 const P = {
   body: '#F5F5F5', // stone-100
   line: '#2E2E2E', // amber-700 (charcoal)
-  glass: '#F5C7D4', // sky-200 (red tint)
+  glass: '#FECDCA', // sky-200 (red tint)
   white: '#ffffff',
-  accent: '#A50034', // sky-700 (red)
-  air: '#BD1A4C', // sky-600
-  heat: '#A50034', // sky-700
+  accent: '#D92D20', // sky-700 (red)
+  air: '#E5372A', // sky-600
+  heat: '#D92D20', // sky-700
   led: '#10b981', // emerald-500
   shade: '#E5E5E5', // stone-200
 };

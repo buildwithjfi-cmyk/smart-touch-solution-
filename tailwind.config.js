@@ -8,21 +8,23 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Site palette: LG-style red (primary), charcoal (accent), neutral greys.
+        // Site palette: Smart Touch vermilion red (primary), charcoal (accent), neutral greys.
+        // Keep this an orange-leaning red: do NOT use LG's crimson (#A50034) or any other
+        // appliance brand's colour, so the site never looks like a manufacturer's own page.
         // The whole site uses `sky-*` for primary, `amber-*` for accent and `stone-*`
         // for greys, so changing these scales re-themes every page.
         sky: {
-          50: '#FDF3F6',
-          100: '#FAE3EA',
-          200: '#F5C7D4',
-          300: '#EC9DB3',
-          400: '#E06F8F',
-          500: '#D13D69',
-          600: '#BD1A4C',
-          700: '#A50034', // LG red: main buttons, links
-          800: '#8A002B',
-          900: '#6E0022',
-          950: '#45001A',
+          50: '#FEF3F2',
+          100: '#FEE4E2',
+          200: '#FECDCA',
+          300: '#FDA29B',
+          400: '#F97066',
+          500: '#F04438',
+          600: '#E5372A',
+          700: '#D92D20', // Smart Touch red: main buttons, links
+          800: '#B42318',
+          900: '#912018',
+          950: '#55160C',
         },
         amber: {
           50: '#F6F6F6',
@@ -61,9 +63,9 @@ module.exports = {
           amber: "#2E2E2E",
           gold: "#1F1F1F",
           orange: "#2E2E2E",
-          blue: "#A50034",
-          royal: "#8A002B",
-          sky: "#FAE3EA",
+          blue: "#D92D20",
+          royal: "#B42318",
+          sky: "#FEE4E2",
           green: "#059669",
         },
       },

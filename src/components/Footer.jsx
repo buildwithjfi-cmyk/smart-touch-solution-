@@ -99,7 +99,7 @@ export default function Footer() {
           <div className="space-y-2 pt-2 text-xs">
             <div className="flex items-center gap-2 text-stone-700">
               <MapPin className="w-4 h-4 text-amber-700 shrink-0" />
-              <span>Doorstep Service at Your Home Across Bangalore</span>
+              <span>Service-area business: our technicians come to your home across Bengaluru, Karnataka. No walk-in shop.</span>
             </div>
             <div className="flex items-center gap-2 text-stone-700">
               <Phone className="w-4 h-4 text-amber-700 shrink-0" />
@@ -178,8 +178,14 @@ export default function Footer() {
       <div className="border-t border-stone-200 bg-stone-200/60 py-6 px-4 text-center text-xs text-stone-700">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
           <p>© {new Date().getFullYear()} Smart Touch Appliances (www.smarttouchappliances.com). All rights reserved.</p>
-          <p className="text-stone-700">Doorstep Service • Inspect • Estimate • Repair</p>
+          <nav aria-label="Policies" className="flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <Link href="/privacy-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Privacy Policy</Link>
+            <Link href="/about/pricing-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Pricing &amp; Warranty Policy</Link>
+          </nav>
         </div>
+        <p className="max-w-7xl mx-auto mt-3 text-[11px] text-stone-600">
+          Smart Touch Appliances is an independent repair service and is not affiliated with, or authorised by, any appliance manufacturer. Brand names are trademarks of their respective owners.
+        </p>
       </div>
     </footer>
   );

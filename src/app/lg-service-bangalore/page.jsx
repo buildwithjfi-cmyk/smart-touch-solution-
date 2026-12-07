@@ -6,8 +6,8 @@ import ApplianceIcon from '@/components/ApplianceIcon';
 import JsonLd from '@/components/JsonLd';
 
 // LG appliance repair by Smart Touch Appliances, an independent repair service.
-// The page uses a red accent by the owner's choice, inside the site's own layout and type.
-// Do not copy LG's website design, and keep the independent / not-affiliated wording prominent:
+// The page uses the site's own palette, layout and type (never LG's colours or design).
+// Keep the independent / not-affiliated wording prominent:
 // no LG logos, phone numbers or "service centre" / "authorised" claims.
 
 const SITE = 'https://www.smarttouchappliances.com';
@@ -149,7 +149,7 @@ function CallButton({ className = '' }) {
   return (
     <a
       href={`tel:${PHONE}`}
-      className={`rounded-full bg-red-700 hover:bg-red-800 text-white shadow-[0_4px_14px_rgba(185,28,28,0.25)] px-7 py-3.5 text-sm sm:text-base font-extrabold flex items-center justify-center gap-2 transition-colors ${className}`}
+      className={`rounded-full bg-sky-700 hover:bg-sky-800 text-white shadow-[0_4px_14px_rgba(217,45,32,0.25)] px-7 py-3.5 text-sm sm:text-base font-extrabold flex items-center justify-center gap-2 transition-colors ${className}`}
     >
       <Phone className="w-4 h-4 fill-white shrink-0" aria-hidden="true" />
       <span>Call {PHONE_LABEL}</span>
@@ -174,7 +174,7 @@ function WhatsAppButton({ className = '' }) {
 function SectionHeading({ eyebrow, title, intro }) {
   return (
     <div className="sm:text-center max-w-2xl sm:mx-auto space-y-2">
-      <span className="text-xs font-bold text-red-700 uppercase tracking-wider">{eyebrow}</span>
+      <span className="text-xs font-bold text-sky-700 uppercase tracking-wider">{eyebrow}</span>
       <h2 className="text-2xl sm:text-4xl font-extrabold text-stone-900">{title}</h2>
       {intro && <p className="text-stone-700 text-sm sm:text-base">{intro}</p>}
     </div>
@@ -191,24 +191,24 @@ export default function LGServiceBangalorePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 space-y-3 sm:space-y-4">
         <nav aria-label="Breadcrumb">
           <ol className="flex items-center gap-1 text-xs font-semibold text-stone-600">
-            <li><Link href="/" className="hover:text-red-700">Home</Link></li>
+            <li><Link href="/" className="hover:text-sky-700">Home</Link></li>
             <li aria-hidden="true"><ChevronRight className="w-3.5 h-3.5" /></li>
-            <li><Link href="/services" className="hover:text-red-700">Services</Link></li>
+            <li><Link href="/services" className="hover:text-sky-700">Services</Link></li>
             <li aria-hidden="true"><ChevronRight className="w-3.5 h-3.5" /></li>
             <li aria-current="page" className="text-stone-900">LG Appliance Repair</li>
           </ol>
         </nav>
 
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-red-50 via-white to-stone-100 border border-red-100 p-5 sm:p-10 lg:p-14">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-sky-50 via-white to-stone-100 border border-sky-100 p-5 sm:p-10 lg:p-14">
           <div className="relative grid lg:grid-cols-[1.2fr_1fr] gap-8 lg:gap-12 items-center">
             <div className="space-y-4 sm:space-y-5">
-              <span className="inline-flex items-center gap-2 rounded-full bg-white border border-red-200 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-red-800 shadow-xs">
-                <span className="w-2 h-2 rounded-full bg-red-600" aria-hidden="true" />
+              <span className="inline-flex items-center gap-2 rounded-full bg-white border border-sky-200 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-sky-800 shadow-xs">
+                <span className="w-2 h-2 rounded-full bg-sky-600" aria-hidden="true" />
                 Independent LG appliance repair
               </span>
 
               <h1 className="text-[30px] leading-[1.1] sm:text-5xl lg:text-[56px] font-black tracking-tight text-stone-900">
-                LG Appliance Repair <span className="text-red-700">in Bangalore</span>
+                LG Appliance Repair <span className="text-sky-700">in Bangalore</span>
               </h1>
 
               <p className="text-stone-700 text-base sm:text-lg leading-relaxed max-w-xl">
@@ -218,7 +218,7 @@ export default function LGServiceBangalorePage() {
               <ul className="flex flex-wrap gap-2">
                 {promises.map(({ Icon, label }) => (
                   <li key={label} className="inline-flex items-center gap-1.5 rounded-full bg-white border border-stone-200 px-3 py-1.5 text-xs sm:text-sm font-semibold text-stone-800">
-                    <Icon className="w-4 h-4 text-red-700 shrink-0" aria-hidden="true" />
+                    <Icon className="w-4 h-4 text-sky-700 shrink-0" aria-hidden="true" />
                     {label}
                   </li>
                 ))}
@@ -236,14 +236,14 @@ export default function LGServiceBangalorePage() {
             </div>
 
             {/* LG appliances we repair */}
-            <div className="rounded-2xl bg-white border border-stone-200 shadow-[0_12px_40px_-12px_rgba(185,28,28,0.22)] p-3 sm:p-4">
+            <div className="rounded-2xl bg-white border border-stone-200 shadow-[0_12px_40px_-12px_rgba(217,45,32,0.22)] p-3 sm:p-4">
               <p className="px-2 pt-1 pb-2 text-xs font-bold uppercase tracking-wider text-stone-600">LG appliances we repair</p>
               <ul className="divide-y divide-stone-100">
                 {appliances.map((a) => (
                   <li key={a.id}>
                     <a
                       href={`#${a.id}`}
-                      className="group flex items-center gap-3.5 rounded-xl p-2.5 hover:bg-red-50 transition-colors"
+                      className="group flex items-center gap-3.5 rounded-xl p-2.5 hover:bg-sky-50 transition-colors"
                     >
                       <span className="w-14 h-14 shrink-0 rounded-xl bg-stone-100 group-hover:bg-white flex items-center justify-center" aria-hidden="true">
                         <ApplianceIcon name={a.icon} className="w-10 h-10" />
@@ -252,7 +252,7 @@ export default function LGServiceBangalorePage() {
                         <span className="block font-bold text-stone-900 leading-tight">{a.title}</span>
                         <span className="block text-xs font-medium text-stone-600 mt-0.5">{a.types}</span>
                       </span>
-                      <ChevronRight className="w-5 h-5 text-stone-400 group-hover:text-red-700 shrink-0" aria-hidden="true" />
+                      <ChevronRight className="w-5 h-5 text-stone-400 group-hover:text-sky-700 shrink-0" aria-hidden="true" />
                     </a>
                   </li>
                 ))}
@@ -279,7 +279,7 @@ export default function LGServiceBangalorePage() {
                 </span>
                 <div>
                   <h3 className="text-lg font-bold text-stone-900 leading-tight">{a.title}</h3>
-                  <p className="text-xs font-semibold text-red-700 mt-0.5">{a.types}</p>
+                  <p className="text-xs font-semibold text-sky-700 mt-0.5">{a.types}</p>
                 </div>
               </div>
 
@@ -290,7 +290,7 @@ export default function LGServiceBangalorePage() {
                   </p>
                   <ul className="flex flex-wrap gap-1.5">
                     {a.families.map((f) => (
-                      <li key={f} className="rounded-full bg-red-50 border border-red-100 px-2.5 py-1 text-xs font-semibold text-red-900">{f}</li>
+                      <li key={f} className="rounded-full bg-sky-50 border border-sky-100 px-2.5 py-1 text-xs font-semibold text-sky-900">{f}</li>
                     ))}
                   </ul>
                 </div>
@@ -311,7 +311,7 @@ export default function LGServiceBangalorePage() {
 
                 <Link
                   href={a.href}
-                  className="group mt-auto flex items-center justify-between border-t border-stone-200 pt-4 text-sm font-extrabold text-red-700 hover:text-red-800"
+                  className="group mt-auto flex items-center justify-between border-t border-stone-200 pt-4 text-sm font-extrabold text-sky-700 hover:text-sky-800"
                 >
                   All {a.title.replace('LG ', '').toLowerCase().replace('air conditioner', 'AC')} repairs
                   <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
@@ -335,7 +335,7 @@ export default function LGServiceBangalorePage() {
             <a
               key={g.id}
               href={`#${g.id}`}
-              className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white pl-1.5 pr-4 py-1.5 text-sm font-bold text-stone-800 hover:border-red-300 hover:bg-red-50 transition-colors"
+              className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white pl-1.5 pr-4 py-1.5 text-sm font-bold text-stone-800 hover:border-sky-300 hover:bg-sky-50 transition-colors"
             >
               <span className="w-7 h-7 rounded-full bg-stone-100 flex items-center justify-center" aria-hidden="true">
                 <ApplianceIcon name={g.icon} className="w-5 h-5" />
@@ -352,7 +352,7 @@ export default function LGServiceBangalorePage() {
               <dl className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {g.codes.map(({ code, meaning }) => (
                   <div key={code} className="flex items-center gap-3 rounded-xl border border-stone-200 bg-white p-3">
-                    <dt className="min-w-[4.25rem] h-12 shrink-0 rounded-lg bg-stone-900 text-red-300 font-mono font-extrabold text-base flex items-center justify-center px-2">
+                    <dt className="min-w-[4.25rem] h-12 shrink-0 rounded-lg bg-stone-900 text-sky-300 font-mono font-extrabold text-base flex items-center justify-center px-2">
                       {code}
                     </dt>
                     <dd className="text-sm text-stone-700 leading-snug">{meaning}</dd>
@@ -365,7 +365,7 @@ export default function LGServiceBangalorePage() {
 
         <p className="text-center text-sm text-stone-700">
           Code still showing after a restart?{' '}
-          <a href={`tel:${PHONE}`} className="font-bold text-red-700 hover:underline">Call us</a>
+          <a href={`tel:${PHONE}`} className="font-bold text-sky-700 hover:underline">Call us</a>
           {' '}and our technician will diagnose it at your home.
         </p>
       </section>
@@ -381,13 +381,13 @@ export default function LGServiceBangalorePage() {
               If your appliance is still covered by LG&apos;s manufacturer warranty, contact LG directly. A repair by an independent technician may affect that warranty.
             </p>
           </div>
-          <div className="rounded-2xl border-2 border-red-200 bg-red-50 p-5 sm:p-6 space-y-3">
-            <span className="inline-block rounded-full bg-red-700 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">Out of warranty</span>
+          <div className="rounded-2xl border-2 border-sky-200 bg-sky-50 p-5 sm:p-6 space-y-3">
+            <span className="inline-block rounded-full bg-sky-700 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">Out of warranty</span>
             <h3 className="text-lg font-bold text-stone-900">Call Smart Touch Appliances</h3>
             <p className="text-sm text-stone-700 leading-relaxed">
               We repair it at your home for a ₹199 inspection charge, give you an estimate before any work, and cover our repair with a 365-day warranty.
             </p>
-            <a href={`tel:${PHONE}`} className="inline-flex items-center gap-1.5 text-sm font-extrabold text-red-700 hover:text-red-800">
+            <a href={`tel:${PHONE}`} className="inline-flex items-center gap-1.5 text-sm font-extrabold text-sky-700 hover:text-sky-800">
               <Phone className="w-4 h-4" aria-hidden="true" /> {PHONE_LABEL}
             </a>
           </div>

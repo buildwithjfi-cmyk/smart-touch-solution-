@@ -34,6 +34,7 @@ const businessSchema = {
     addressRegion: 'Karnataka',
     addressCountry: 'IN',
   },
+  // Service-area business: no walk-in shop, so no street address is published.
   areaServed: { '@type': 'City', name: 'Bengaluru' },
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
