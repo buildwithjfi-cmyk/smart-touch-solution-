@@ -8,7 +8,7 @@ import ApplianceIcon from '@/components/ApplianceIcon';
 export const metadata = {
   alternates: { canonical: '/services' },
   title: 'Doorstep Appliance Repair Services Bangalore | Washing Machine, Fridge & AC Care',
-  description: 'Complete range of doorstep home appliance repair services in Bangalore. Doorstep repair for Washing Machines, Refrigerators, Inverter ACs, Microwaves, and Dryers. Call +91 99162 07964.',
+  description: 'Complete range of doorstep home appliance repair services in Bangalore. Doorstep repair for Washing Machines, Refrigerators and Inverter ACs. Call +91 99162 07964.',
 };
 
 export default function ServicesPage() {
@@ -53,26 +53,6 @@ export default function ServicesPage() {
       href: '/services/ac-service',
       highlights: ['High-Pressure Jet Wash', 'Gas Leak Testing & Refill', 'Inverter PCB Module Repairs', 'Copper Pipe Brazing & Insulation']
     },
-    {
-      title: 'Microwave Oven Service',
-      icon: 'microwave',
-      models: 'Solo • Grill • Convection Ovens',
-      desc: 'Fix magnetron heating failures, touch panel button issues, internal sparks, and turntable motor problems.',
-      price: 'Inspection ₹199',
-      warranty: '365 Days Warranty After Repair',
-      href: '/services/microwave',
-      highlights: ['Magnetron Heating Replacement', 'Touchpad Membrane Fix', 'Sparking Mica Sheet Replacement', 'Turntable Motor Fix']
-    },
-    {
-      title: 'Dryer Repair Service',
-      icon: 'dryer',
-      models: 'Clothes Dryers • Washer Dryers',
-      desc: 'Fix dryers that do not heat, drums that do not turn, loud noise, long drying times, and error codes.',
-      price: 'Inspection ₹199',
-      warranty: '365 Days Warranty After Repair',
-      href: '/services/dryer',
-      highlights: ['Heating Element & Sensor Fix', 'Drum Belt & Roller Replacement', 'Motor & Noise Repair', 'Washer Dryer Combo Repair']
-    }
   ];
 
   return (
@@ -91,7 +71,7 @@ export default function ServicesPage() {
             </h1>
 
             <p className="text-stone-700 text-base sm:text-xl leading-relaxed">
-              Doorstep repair and servicing for Washing Machines, Refrigerators, ACs, Microwaves, and Dryers across Bangalore with genuine spare parts.
+              Doorstep repair and servicing for Washing Machines, Refrigerators and ACs across Bangalore with genuine spare parts.
             </p>
 
             <div className="pt-2 flex flex-col sm:flex-row justify-center items-stretch sm:items-center gap-3">

@@ -28,8 +28,6 @@ export default function Navbar() {
     { label: 'Washer', icon: 'washer', href: '/services/washing-machine' },
     { label: 'Fridge', icon: 'fridge', href: '/services/refrigerator' },
     { label: 'AC', icon: 'ac', href: '/services/ac-service' },
-    { label: 'Microwave', icon: 'microwave', href: '/services/microwave' },
-    { label: 'Dryer', icon: 'dryer', href: '/services/dryer' },
   ];
 
   const usps = [
@@ -139,20 +137,6 @@ export default function Navbar() {
                   <div>
                     <span className="block">AC Service & Jet Wash</span>
                     <span className="text-[10px] font-medium text-stone-600">High-Pressure Jet • Freon Gas</span>
-                  </div>
-                </Link>
-                <Link href="/services/microwave" className="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
-                  <ApplianceIcon name="microwave" className="w-6 h-6 shrink-0" />
-                  <div>
-                    <span className="block">Microwave Oven Repair</span>
-                    <span className="text-[10px] font-medium text-stone-600">Magnetron • Touchpad Panels</span>
-                  </div>
-                </Link>
-                <Link href="/services/dryer" className="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
-                  <ApplianceIcon name="dryer" className="w-6 h-6 shrink-0" />
-                  <div>
-                    <span className="block">Dryer Repair</span>
-                    <span className="text-[10px] font-medium text-stone-600">Dryers • Washer Dryers</span>
                   </div>
                 </Link>
                 <div className="pt-1 border-t border-stone-100">
@@ -269,7 +253,7 @@ export default function Navbar() {
             className="lg:hidden -mx-4 sm:-mx-6 mt-2 px-4 sm:px-6 pt-4 pb-24 border-t border-stone-200 flex flex-col gap-1 max-h-[calc(100dvh-3.5rem)] overflow-y-auto overscroll-contain bg-white"
           >
             <p className="px-3 text-xs font-bold uppercase tracking-wider text-stone-500">What needs fixing?</p>
-            <ul className="grid grid-cols-5 gap-1 pb-3 mb-1 border-b border-stone-200">
+            <ul className="grid grid-cols-3 gap-1 pb-3 mb-1 border-b border-stone-200">
               {quickAppliances.map((a) => (
                 <li key={a.href}>
                   <Link href={a.href} onClick={closeMenu} className="flex flex-col items-center gap-1 py-2 rounded-xl active:bg-stone-100">
@@ -304,8 +288,6 @@ export default function Navbar() {
                   <Link href="/services/washing-machine" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Washing Machine Repair</Link>
                   <Link href="/services/refrigerator" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Refrigerator Repair</Link>
                   <Link href="/services/ac-service" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">AC Service & Jet Wash</Link>
-                  <Link href="/services/microwave" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Microwave Repair</Link>
-                  <Link href="/services/dryer" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Dryer Repair</Link>
                 </div>
               )}
             </div>

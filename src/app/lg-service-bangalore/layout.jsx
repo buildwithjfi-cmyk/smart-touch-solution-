@@ -1,5 +1,5 @@
 const title = 'LG Appliance Repair in Bangalore | Independent Doorstep Technicians';
-const description = 'Doorstep repair for LG washing machines, refrigerators, ACs, microwaves and dryers in Bangalore by Smart Touch Appliances, an independent repair service. ₹199 inspection, estimate before work, 365 days warranty. Call +91 99162 07964.';
+const description = 'Doorstep repair for LG washing machines, refrigerators and ACs in Bangalore by Smart Touch Appliances, an independent repair service. ₹199 inspection, estimate before work, 365 days warranty. Call +91 99162 07964.';
 
 export const metadata = {
   title,

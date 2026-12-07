@@ -31,20 +31,6 @@ const appliances = [
     desc: 'Weak cooling, water dripping, gas leaks, foam jet service and PCB faults.',
     href: '/services/ac-service',
   },
-  {
-    title: 'LG Microwave Oven',
-    icon: 'microwave',
-    sub: 'Solo • Grill • Convection',
-    desc: 'Not heating, sparking inside and touchpad not responding.',
-    href: '/services/microwave',
-  },
-  {
-    title: 'LG Dryer',
-    icon: 'dryer',
-    sub: 'Clothes dryer • Washer dryer',
-    desc: 'Clothes still damp, drum not turning and drying cycle errors.',
-    href: '/services/dryer',
-  },
 ];
 
 // Common error codes shown on LG front load and top load washing machines
@@ -104,7 +90,7 @@ export default function LGServiceBangalorePage() {
               LG Appliance Repair <span className="text-sky-700">In Bangalore</span>
             </h1>
             <p className="text-stone-700 text-base sm:text-lg">
-              Our technicians repair LG washing machines, fridges, ACs, microwaves and dryers at your home.
+              Our technicians repair LG washing machines, fridges and ACs at your home.
             </p>
             <ul className="flex flex-wrap justify-center gap-x-4 gap-y-1.5 text-sm font-semibold text-stone-700">
               <li className="flex items-center gap-1.5"><span aria-hidden="true">🔍</span>₹199 inspection</li>

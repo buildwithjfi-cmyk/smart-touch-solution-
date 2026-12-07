@@ -163,8 +163,6 @@ export default function ContactPage() {
                     <option>Washing Machine</option>
                     <option>Refrigerator / Fridge</option>
                     <option>Air Conditioner (AC)</option>
-                    <option>Microwave Oven</option>
-                    <option>Dryer / Washer Dryer</option>
                   </select>
                 </div>
               </div>

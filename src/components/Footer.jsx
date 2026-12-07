@@ -93,7 +93,7 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-stone-700 text-sm leading-relaxed">
-            Smart Touch Appliances (`www.smarttouchappliances.com`) provides doorstep home appliance repair across Bangalore for washing machines, fridges, ACs, microwaves, and dryers with a ₹199 inspection charge, an estimate before any work, and 365 days warranty after repair.
+            Smart Touch Appliances (`www.smarttouchappliances.com`) provides doorstep home appliance repair across Bangalore for washing machines, fridges and ACs with a ₹199 inspection charge, an estimate before any work, and 365 days warranty after repair.
           </p>
 
           <div className="space-y-2 pt-2 text-xs">
@@ -153,8 +153,6 @@ export default function Footer() {
             <li className="hover:text-amber-700 transition-colors">Side-by-Side Refrigerator Fix</li>
             <li className="hover:text-amber-700 transition-colors">Split & Window AC Servicing</li>
             <li className="hover:text-amber-700 transition-colors">AC Gas Refill & Jet Cleaning</li>
-            <li className="hover:text-amber-700 transition-colors">Microwave Oven Repair</li>
-            <li className="hover:text-amber-700 transition-colors">Dryer & Washer Dryer Repair</li>
             <li className="hover:text-amber-700 transition-colors">Water Purifier & Dishwasher</li>
           </ul>
         </FooterSection>

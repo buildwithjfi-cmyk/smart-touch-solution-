@@ -11,7 +11,7 @@ import JsonLd from '@/components/JsonLd';
 export const metadata = {
   alternates: { canonical: '/' },
   title: 'Smart Touch Appliances | Doorstep Appliance Repair Bangalore',
-  description: 'Doorstep repair for Washing Machines, Fridges, ACs, Microwaves & Dryers in Bangalore. ₹199 inspection, estimate before work & 365 days warranty after repair. Call +91 99162 07964.',
+  description: 'Doorstep repair for Washing Machines, Fridges & ACs in Bangalore. ₹199 inspection, estimate before work & 365 days warranty after repair. Call +91 99162 07964.',
 };
 
 const SITE = 'https://www.smarttouchappliances.com';
@@ -27,7 +27,7 @@ const businessSchema = {
   image: `${SITE}/hero-cover.webp`,
   telephone: '+91-99162-07964',
   priceRange: '₹₹',
-  description: 'Doorstep repair for washing machines, refrigerators, ACs, microwaves and dryers across Bangalore. ₹199 inspection, estimate before work and 365 days warranty after repair.',
+  description: 'Doorstep repair for washing machines, refrigerators and ACs across Bangalore. ₹199 inspection, estimate before work and 365 days warranty after repair.',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Bengaluru',
@@ -42,8 +42,6 @@ const businessSchema = {
       ['Washing Machine Repair', '/services/washing-machine'],
       ['Refrigerator Repair', '/services/refrigerator'],
       ['AC Service & Repair', '/services/ac-service'],
-      ['Microwave Oven Repair', '/services/microwave'],
-      ['Dryer Repair', '/services/dryer'],
     ].map(([name, path]) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name, url: `${SITE}${path}`, areaServed: 'Bengaluru' },
@@ -77,30 +75,12 @@ export default function HomePage() {
       href: '/services/ac-service',
       highlights: ['Jet service', 'Gas leak & refill', 'Inverter PCB'],
     },
-    {
-      title: 'Microwave Oven',
-      icon: 'microwave',
-      sub: 'Solo • Grill • Convection',
-      desc: 'Not heating, sparking inside or touchpad not responding.',
-      href: '/services/microwave',
-      highlights: ['Not heating', 'Sparking', 'Touchpad'],
-    },
-    {
-      title: 'Dryer',
-      icon: 'dryer',
-      sub: 'Clothes dryer • Washer dryer',
-      desc: 'Clothes still damp, drum not turning or error codes on the display.',
-      href: '/services/dryer',
-      highlights: ['No heat', 'Drum & belt', 'Error codes'],
-    },
   ];
 
   const applianceTiles = [
     { label: 'Washer', icon: 'washer', href: '/services/washing-machine' },
     { label: 'Fridge', icon: 'fridge', href: '/services/refrigerator' },
     { label: 'AC', icon: 'ac', href: '/services/ac-service' },
-    { label: 'Microwave', icon: 'microwave', href: '/services/microwave' },
-    { label: 'Dryer', icon: 'dryer', href: '/services/dryer' },
   ];
 
   const promises = [
@@ -139,10 +119,10 @@ export default function HomePage() {
               </div>
 
               <div className="row-start-2 px-4 pt-5 pb-2 sm:px-10 sm:pt-8 sm:pb-10 lg:p-0 space-y-5 lg:space-y-4">
-              {/* Appliance picker: one row of five round icons, fits a 360px phone without scrolling */}
+              {/* Appliance picker: one row of three round icons, fits a 360px phone without scrolling */}
               <div className="space-y-2">
                 <h2 className="text-sm font-bold text-stone-900">What needs fixing?</h2>
-                <ul className="grid grid-cols-5 gap-1 sm:gap-3">
+                <ul className="grid grid-cols-3 gap-1 sm:gap-3">
                   {applianceTiles.map((tile) => (
                     <li key={tile.href}>
                       <Link
