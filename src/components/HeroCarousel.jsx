@@ -15,8 +15,8 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 // dot or swipes, and never runs for visitors who ask for reduced motion.
 const SLIDES = [
   {
-    mobile: { src: '/hero-cover-mobile.webp', width: 720, height: 498 }, // oven to the man's left shoulder,
-    wide: { src: '/hero-cover.webp', width: 1774, height: 887 },
+    mobile: { src: '/hero-cover-mobile.webp?v=2', width: 720, height: 498 }, // oven to the man's left shoulder,
+    wide: { src: '/hero-cover.webp?v=2', width: 1774, height: 887 },
     alt: 'Smiling technician giving a thumbs up beside a refrigerator, washing machine, oven and AC',
     position: 'object-center sm:object-[50%_25%] lg:object-[100%_35%]',
     // Appliances sit behind the desktop text column in this photo, so lighten the left side.

@@ -124,7 +124,8 @@ export default function HomePage() {
               {/* Appliance picker: one row of three round icons, fits a 360px phone without scrolling */}
               <div className="space-y-2">
                 <h2 className="text-sm font-bold text-stone-900">What needs fixing?</h2>
-                <ul className="grid grid-cols-3 gap-1 sm:gap-3">
+                {/* Desktop: sit side by side at their own width, so the last icon never runs onto the photo */}
+                <ul className="grid grid-cols-3 gap-1 sm:gap-3 lg:flex lg:gap-6">
                   {applianceTiles.map((tile) => (
                     <li key={tile.href}>
                       <Link

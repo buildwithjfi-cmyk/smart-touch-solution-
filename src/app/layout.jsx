@@ -15,23 +15,13 @@ export const metadata = {
     description: 'Doorstep Washing Machine, Fridge & AC Repair in Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
     url: 'https://www.smarttouchappliances.com',
     siteName: 'Smart Touch Appliances',
-    images: [
-      {
-        url: '/homepage-whatsapp-image.webp',
-        width: 1200,
-        height: 630,
-        type: 'image/webp',
-        alt: 'Smart Touch Appliances Bangalore Happy Family with Appliances',
-      },
-    ],
     locale: 'en_IN',
     type: 'website',
   },
   twitter: {
-    card: 'summary_large_image',
+    card: 'summary',
     title: 'Smart Touch Appliances - Bangalore Home Appliance Solutions',
     description: 'Doorstep Washing Machine, Fridge & AC Repair in Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
-    images: ['/homepage-whatsapp-image.webp'],
   },
   // Favicons use /icon.svg, a bolder version of the logo that stays readable at tab size.
   // Bump ?v= whenever the icon changes so browsers fetch the new file instead of a cached one.

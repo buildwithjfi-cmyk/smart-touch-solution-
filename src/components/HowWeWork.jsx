@@ -91,29 +91,26 @@ function StepArt({ name }) {
 
 // Card header: shows the step photo once it loads; until then (or if the
 // file is missing) the line illustration stays visible underneath.
+// The photo is visible from the first paint and covers the line drawing underneath.
+// Don't make it depend on JavaScript (e.g. opacity-0 until onLoad): if scripts fail or
+// load late, the photos would stay invisible. Only a failed image is hidden, which
+// reveals the drawing.
 function StepImage({ src, alt, art, last }) {
-  const imgRef = useRef(null);
-  const [loaded, setLoaded] = useState(false);
-
-  // A cached image can finish loading before React hydrates; catch that case.
-  useEffect(() => {
-    const img = imgRef.current;
-    if (img && img.complete && img.naturalWidth > 0) setLoaded(true);
-  }, []);
+  const [failed, setFailed] = useState(false);
 
   return (
     <div className={`relative rounded-xl h-36 sm:h-40 overflow-hidden flex items-center justify-center ${last ? 'bg-amber-50 text-amber-300' : 'bg-sky-50 text-sky-300'}`}>
-      {!loaded && <StepArt name={art} />}
-      <img
-        ref={imgRef}
-        src={src}
-        alt={loaded ? alt : ''}
-        loading="lazy"
-        decoding="async"
-        onLoad={() => setLoaded(true)}
-        onError={() => setLoaded(false)}
-        className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${loaded ? 'opacity-100' : 'opacity-0'}`}
-      />
+      <StepArt name={art} />
+      {!failed && (
+        <img
+          src={src}
+          alt={alt}
+          loading="lazy"
+          decoding="async"
+          onError={() => setFailed(true)}
+          className="absolute inset-0 w-full h-full object-cover"
+        />
+      )}
     </div>
   );
 }
