@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from 'react';
-import { Phone, MapPin, Clock, ShieldCheck, CheckCircle2, Award } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, ShieldCheck, CheckCircle2, Award } from 'lucide-react';
 import AreaCheckerWidget from '@/components/AreaCheckerWidget';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 
@@ -204,6 +204,10 @@ export default function ContactPage() {
               <p className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-sky-600" />
                 <span>Hotline: +91 99162 07964</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <Mail className="w-4 h-4 text-sky-600" />
+                <span>Email: <a href="mailto:smarttouchappliance@gmail.com" className="text-sky-700 hover:underline">smarttouchappliance@gmail.com</a></span>
               </p>
               <p className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-sky-600" />

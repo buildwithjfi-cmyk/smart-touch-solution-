@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Phone, MapPin, ChevronRight, ChevronDown, HeartHandshake } from 'lucide-react';
+import { Phone, Mail, MapPin, ChevronRight, ChevronDown, HeartHandshake } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 
 // Footer link group: a tap-to-open section on phones, always open from md up.
@@ -105,6 +105,10 @@ export default function Footer() {
               <Phone className="w-4 h-4 text-amber-700 shrink-0" />
               <span>Direct Hotline: <strong className="text-amber-700">+91 99162 07964</strong></span>
             </div>
+            <div className="flex items-center gap-2 text-stone-700">
+              <Mail className="w-4 h-4 text-amber-700 shrink-0" />
+              <span>Email: <a href="mailto:smarttouchappliance@gmail.com" className="font-bold text-amber-700 hover:underline">smarttouchappliance@gmail.com</a></span>
+            </div>
           </div>
         </div>
 
@@ -184,7 +188,7 @@ export default function Footer() {
           </nav>
         </div>
         <p className="max-w-7xl mx-auto mt-3 text-[11px] text-stone-600">
-          Smart Touch Appliances is an independent repair service and is not affiliated with, or authorised by, any appliance manufacturer. Brand names are trademarks of their respective owners.
+          Smart Touch Appliances is an independent company and is not affiliated with, or authorised by, any appliance manufacturer. Brand names are trademarks of their respective owners.
         </p>
       </div>
     </footer>

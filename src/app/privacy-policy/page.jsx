@@ -12,12 +12,13 @@ export const metadata = {
 const UPDATED = '7 December 2026';
 const PHONE = '+919916207964';
 const PHONE_LABEL = '+91 99162 07964';
+const EMAIL = 'smarttouchappliance@gmail.com';
 
 const sections = [
   {
     title: 'Who we are',
     body: [
-      'Smart Touch Appliances (www.smarttouchappliances.com) is an independent doorstep appliance repair service in Bengaluru, Karnataka, India. We are not affiliated with, or authorised by, any appliance manufacturer. In this policy, "we", "us" and "our" mean Smart Touch Appliances.',
+      'Smart Touch Appliances (www.smarttouchappliances.com) is an independent company providing doorstep appliance repair in Bengaluru, Karnataka, India. We are not affiliated with, or authorised by, any appliance manufacturer. In this policy, "we", "us" and "our" mean Smart Touch Appliances.',
     ],
   },
   {
@@ -61,7 +62,7 @@ const sections = [
   {
     title: 'Your rights',
     body: [
-      'Under India\'s Digital Personal Data Protection Act, 2023, you can ask us what personal information we hold about you, ask us to correct or delete it, and withdraw any consent you gave. To do this, call or WhatsApp us using the details below. We will reply within a reasonable time.',
+      'Under India\'s Digital Personal Data Protection Act, 2023, you can ask us what personal information we hold about you, ask us to correct or delete it, and withdraw any consent you gave. To do this, call, WhatsApp or email us using the details below. We will reply within a reasonable time.',
     ],
   },
   {
@@ -121,6 +122,10 @@ export default function PrivacyPolicyPage() {
           <p className="text-stone-700">
             Phone and WhatsApp:{' '}
             <a href={`tel:${PHONE}`} className="font-bold text-sky-700 hover:underline">{PHONE_LABEL}</a>
+          </p>
+          <p className="text-stone-700">
+            Email:{' '}
+            <a href={`mailto:${EMAIL}`} className="font-bold text-sky-700 hover:underline">{EMAIL}</a>
           </p>
           <p className="text-stone-700">
             See also our <Link href="/about/pricing-policy" className="font-bold text-sky-700 hover:underline">Pricing &amp; Warranty Policy</Link>.

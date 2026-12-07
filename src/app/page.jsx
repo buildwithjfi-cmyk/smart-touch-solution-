@@ -26,6 +26,7 @@ const businessSchema = {
   logo: `${SITE}/logo.png`,
   image: `${SITE}/hero-cover.webp`,
   telephone: '+91-99162-07964',
+  email: 'smarttouchappliance@gmail.com',
   priceRange: '₹₹',
   description: 'Doorstep repair for washing machines, refrigerators and ACs across Bangalore. ₹199 inspection, estimate before work and 365 days warranty after repair.',
   address: {
