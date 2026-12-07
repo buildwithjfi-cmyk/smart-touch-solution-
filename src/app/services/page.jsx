@@ -16,7 +16,7 @@ export default function ServicesPage() {
     {
       title: 'Washing Machine Repair Service',
       icon: 'washer',
-      models: 'Front Load • Top Load • Semi-Automatic',
+      models: 'Front Load • Top Load',
       desc: 'Fix spinning motor failures, water leaks, drum noise, PCB electronics, and door latch locks across LG, Samsung, Bosch, IFB, and Siemens machines.',
       price: 'Inspection ₹199',
       href: '/services/washing-machine',

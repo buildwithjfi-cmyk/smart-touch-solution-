@@ -13,7 +13,7 @@ const PHONE = '+919916207964';
 const PHONE_LABEL = '+91 99162 07964';
 
 const ALL_SERVICES = [
-  { label: 'Washing Machine Repair', icon: 'washer', href: '/services/washing-machine', sub: 'Front load • Top load • Semi-automatic' },
+  { label: 'Washing Machine Repair', icon: 'washer', href: '/services/washing-machine', sub: 'Front load • Top load' },
   { label: 'Refrigerator Repair', icon: 'fridge', href: '/services/refrigerator', sub: 'Single door • Double door • Side-by-side' },
   { label: 'AC Service & Repair', icon: 'ac', href: '/services/ac-service', sub: 'Split AC • Window AC • Inverter' },
 ];

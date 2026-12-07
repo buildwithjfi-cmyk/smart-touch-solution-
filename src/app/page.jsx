@@ -56,7 +56,7 @@ export default function HomePage() {
     {
       title: 'Washing Machine',
       icon: 'washer',
-      sub: 'Front load • Top load • Semi-automatic',
+      sub: 'Front load • Top load',
       desc: 'Not spinning, leaking, noisy drum or a dead control board? We fix it at your home.',
       href: '/services/washing-machine',
       highlights: ['Motor & spin', 'PCB board', 'Leaks & noise'],

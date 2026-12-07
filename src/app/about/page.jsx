@@ -37,7 +37,7 @@ const promises = [
 ];
 
 const services = [
-  { title: 'Washing Machine Repair', icon: 'washer', href: '/services/washing-machine', sub: 'Front load • Top load • Semi-automatic' },
+  { title: 'Washing Machine Repair', icon: 'washer', href: '/services/washing-machine', sub: 'Front load • Top load' },
   { title: 'Refrigerator Repair', icon: 'fridge', href: '/services/refrigerator', sub: 'Single door • Double door • Side-by-side' },
   { title: 'AC Service & Repair', icon: 'ac', href: '/services/ac-service', sub: 'Split AC • Window AC • Inverter' },
 ];

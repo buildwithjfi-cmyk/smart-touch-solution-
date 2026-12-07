@@ -49,7 +49,7 @@ const problems = [
 const faqs = [
   {
     q: 'Do you repair front load and top load machines?',
-    a: 'Yes. We repair fully automatic front load and top load machines, as well as semi-automatic machines, at your home.',
+    a: 'Yes. We repair fully automatic front load and top load machines at your home.',
   },
   {
     q: 'Which washing machine brands do you repair?',
@@ -69,8 +69,8 @@ export default function WashingMachineRepairPage() {
       name="Washing Machine"
       eyebrow="Doorstep repair"
       title="Washing Machine Repair"
-      intro="Our technician comes to your home and repairs front load, top load and semi-automatic washing machines on the spot, with genuine spare parts."
-      types={['Front load', 'Top load', 'Semi-automatic', 'Washer dryer']}
+      intro="Our technician comes to your home and repairs front load and top load washing machines on the spot, with genuine spare parts."
+      types={['Front load', 'Top load', 'Washer dryer']}
       brands={['LG', 'Samsung', 'Bosch', 'IFB', 'Siemens', 'Panasonic']}
       problems={problems}
       faqs={faqs}
