@@ -2,16 +2,15 @@ import { ShieldCheck } from 'lucide-react';
 
 export const metadata = {
   alternates: { canonical: '/about/pricing-policy' },
-  title: 'Pricing & Warranty Policy | Smart Touch Appliances',
-  description: '₹199 inspection charge, a clear estimate before any work begins, and 365 days warranty after repair. Doorstep appliance repair in Bangalore. Call +91 99162 07964.',
+  title: 'Pricing Policy | Smart Touch Appliances',
+  description: '₹199 inspection charge and a clear estimate before any work begins. Doorstep appliance repair in Bangalore. Call +91 99162 07964.',
 };
 
 export default function PricingPolicyPage() {
   const terms = [
     'A flat inspection charge of ₹199 applies for the technician visit and fault diagnosis.',
     'Before taking up any work, we give you an estimate. Repair begins only after you approve it.',
-    '365 days warranty on every repair we complete.',
-    'Free re-inspection if the same issue reoccurs during the warranty period.',
+    'You pay once the job is done.',
     'Genuine spare parts used for repairs.',
   ];
 
@@ -24,10 +23,10 @@ export default function PricingPolicyPage() {
               🤝 Simple & Honest Pricing
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-stone-900">
-              Pricing & Warranty Policy
+              Pricing Policy
             </h1>
             <p className="text-stone-700 text-base sm:text-lg">
-              ₹199 inspection charge. An estimate before we take up any work. 365 days warranty after repair.
+              ₹199 inspection charge. An estimate before we take up any work.
             </p>
           </div>
         </div>

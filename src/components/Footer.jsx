@@ -45,7 +45,7 @@ export default function Footer() {
               <span>Doorstep Appliance Repair in Bangalore</span>
             </div>
             <h3 className="text-xl sm:text-3xl font-extrabold text-white">Doorstep Appliance Repair, Right at Your Home</h3>
-            <p className="text-white mt-1 text-sm sm:text-base">₹199 inspection charge • Estimate given before any work • 365 days warranty after repair.</p>
+            <p className="text-white mt-1 text-sm sm:text-base">₹199 inspection charge • Estimate given before any work • Repaired at your home.</p>
           </div>
 
           {/* Desktop only: phones and tablets have the sticky Call/WhatsApp bottom bar */}
@@ -93,7 +93,7 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-stone-700 text-sm leading-relaxed">
-            Smart Touch Appliances (`www.smarttouchappliances.com`) provides doorstep home appliance repair across Bangalore for washing machines, fridges and ACs with a ₹199 inspection charge, an estimate before any work, and 365 days warranty after repair.
+            Smart Touch Appliances (`www.smarttouchappliances.com`) provides doorstep home appliance repair across Bangalore for washing machines, fridges and ACs with a ₹199 inspection charge and an estimate before any work.
           </p>
 
           <div className="space-y-2 pt-2 text-xs">
@@ -136,7 +136,7 @@ export default function Footer() {
             <li>
               <Link href="/about" className="hover:text-amber-700 transition-colors flex items-center gap-1.5">
                 <ChevronRight className="w-3.5 h-3.5 text-amber-700" />
-                <span>About Our Team</span>
+                <span>About Us</span>
               </Link>
             </li>
             <li>
@@ -156,8 +156,7 @@ export default function Footer() {
             <li className="hover:text-amber-700 transition-colors">Single & Double Door Fridge Repair</li>
             <li className="hover:text-amber-700 transition-colors">Side-by-Side Refrigerator Fix</li>
             <li className="hover:text-amber-700 transition-colors">Split & Window AC Servicing</li>
-            <li className="hover:text-amber-700 transition-colors">AC Gas Refill & Jet Cleaning</li>
-            <li className="hover:text-amber-700 transition-colors">Water Purifier & Dishwasher</li>
+            <li className="hover:text-amber-700 transition-colors">AC Gas Refill & Foam Jet Service</li>
           </ul>
         </FooterSection>
 
@@ -184,7 +183,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} Smart Touch Appliances (www.smarttouchappliances.com). All rights reserved.</p>
           <nav aria-label="Policies" className="flex flex-wrap justify-center gap-x-4 gap-y-1">
             <Link href="/privacy-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Privacy Policy</Link>
-            <Link href="/about/pricing-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Pricing &amp; Warranty Policy</Link>
+            <Link href="/about/pricing-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Pricing Policy</Link>
           </nav>
         </div>
         <p className="max-w-7xl mx-auto mt-3 text-[11px] text-stone-600">

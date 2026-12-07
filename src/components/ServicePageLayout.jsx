@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Phone, ShieldCheck, Search, FileText, ChevronRight, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Phone, ShieldCheck, Search, FileText, ChevronRight, CheckCircle2, ArrowRight, Home } from 'lucide-react';
 import ServicePromise from '@/components/ServicePromise';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import ApplianceIcon from '@/components/ApplianceIcon';
@@ -21,7 +21,7 @@ const ALL_SERVICES = [
 const promises = [
   { Icon: Search, label: '₹199 inspection' },
   { Icon: FileText, label: 'Estimate before work' },
-  { Icon: ShieldCheck, label: '365 days warranty' },
+  { Icon: Home, label: 'Repair at home' },
 ];
 
 function CallButton({ className = '' }) {
@@ -205,10 +205,6 @@ export default function ServicePageLayout({
                   <dd className="text-stone-800 mt-0.5">{fix}</dd>
                 </div>
               </dl>
-              <p className="mt-auto pt-4 flex items-center gap-1.5 text-xs font-semibold text-emerald-700">
-                <ShieldCheck className="w-4 h-4" aria-hidden="true" />
-                365 days warranty on the repair
-              </p>
             </li>
           ))}
 
@@ -270,7 +266,7 @@ export default function ServicePageLayout({
           <div className="relative space-y-2 max-w-xl">
             <h2 className="text-2xl sm:text-3xl font-extrabold leading-tight">Book {name === 'AC' ? 'an' : 'a'} {lowerName} technician</h2>
             <p className="text-sky-100 text-sm sm:text-base">
-              ₹199 inspection at your home. You get an estimate first, and the repair has a 365-day warranty.
+              ₹199 inspection at your home. You get an estimate before any work.
             </p>
           </div>
           <div className="relative flex flex-col sm:flex-row gap-3 shrink-0">

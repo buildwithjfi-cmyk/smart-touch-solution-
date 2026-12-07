@@ -59,10 +59,6 @@ const faqs = [
     q: 'How much does fridge repair cost?',
     a: 'The inspection visit is a flat ₹199. After finding the fault, the technician gives you an estimate for the repair, and work starts only after you approve it.',
   },
-  {
-    q: 'Is the repair covered by a warranty?',
-    a: 'Yes. Every repair we complete is covered by a 365-day warranty.',
-  },
 ];
 
 export default function RefrigeratorRepairPage() {

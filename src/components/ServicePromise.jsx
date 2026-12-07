@@ -1,4 +1,4 @@
-import { ShieldCheck, ClipboardCheck, Search, Phone } from 'lucide-react';
+import { ShieldCheck, ClipboardCheck, Search, Phone, Wrench } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 
 const promises = [
@@ -15,10 +15,10 @@ const promises = [
     desc: 'Before taking up any work, we give you a clear estimate for the repair. Work begins only after you approve it.',
   },
   {
-    icon: ShieldCheck,
+    icon: Wrench,
     label: 'Step 3',
-    title: '365 Days Warranty',
-    desc: 'Every repair we complete is covered by a 365-day warranty, so you can rely on it for a full year.',
+    title: 'Repair at Your Home',
+    desc: 'Once you approve, the technician repairs the appliance at your doorstep. You pay when the job is done.',
   },
 ];
 

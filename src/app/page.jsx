@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Phone, CheckCircle2, ChevronRight, Search, FileText, ShieldCheck } from 'lucide-react';
+import { Phone, CheckCircle2, ChevronRight, Search, FileText, ShieldCheck, Home } from 'lucide-react';
 import HeroCarousel from '@/components/HeroCarousel';
 import AreaCheckerWidget from '@/components/AreaCheckerWidget';
 import HowWeWork from '@/components/HowWeWork';
@@ -11,7 +11,7 @@ import JsonLd from '@/components/JsonLd';
 export const metadata = {
   alternates: { canonical: '/' },
   title: 'Smart Touch Appliances | Doorstep Appliance Repair Bangalore',
-  description: 'Doorstep repair for Washing Machines, Fridges & ACs in Bangalore. ₹199 inspection, estimate before work & 365 days warranty after repair. Call +91 99162 07964.',
+  description: 'Doorstep repair for Washing Machines, Fridges & ACs in Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
 };
 
 const SITE = 'https://www.smarttouchappliances.com';
@@ -28,7 +28,7 @@ const businessSchema = {
   telephone: '+91-99162-07964',
   email: 'smarttouchappliance@gmail.com',
   priceRange: '₹₹',
-  description: 'Doorstep repair for washing machines, refrigerators and ACs across Bangalore. ₹199 inspection, estimate before work and 365 days warranty after repair.',
+  description: 'Doorstep repair for washing machines, refrigerators and ACs across Bangalore. ₹199 inspection and an estimate before any work.',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Bengaluru',
@@ -88,7 +88,7 @@ export default function HomePage() {
   const promises = [
     { Icon: Search, label: '₹199 inspection' },
     { Icon: FileText, label: 'Estimate first' },
-    { Icon: ShieldCheck, label: '365-day warranty' },
+    { Icon: Home, label: 'Repair at home' },
   ];
 
   return (

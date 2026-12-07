@@ -2,6 +2,7 @@ import AreaCheckerWidget from '@/components/AreaCheckerWidget';
 import { MapPin, Phone, CheckCircle2, Award, Clock } from 'lucide-react';
 import Link from 'next/link';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
+import { zones } from '@/lib/areas';
 
 export const metadata = {
   alternates: { canonical: '/coverage' },
@@ -10,28 +11,6 @@ export const metadata = {
 };
 
 export default function CoveragePage() {
-  const zones = [
-    {
-      title: 'East Bangalore & IT Hubs',
-      href: '/coverage/east-bangalore',
-      localities: ['Indiranagar', 'Whitefield', 'Marathahalli', 'Bellandur', 'Sarjapur Road', 'CV Raman Nagar', 'Varthur', 'Brookefield', 'Kadubeesanahalli', 'Hoodi', 'Domlur', 'HAL 2nd Stage']
-    },
-    {
-      title: 'South Bangalore Hubs',
-      href: '/coverage/south-bangalore',
-      localities: ['Koramangala', 'HSR Layout', 'JP Nagar', 'Jayanagar', 'BTM Layout', 'Banashankari', 'Electronic City', 'Bommanahalli', 'Bannerghatta Road', 'Arekere', 'Gottigere', 'Kumaraswamy Layout']
-    },
-    {
-      title: 'North Bangalore & Airport Zone',
-      href: '/coverage/north-bangalore',
-      localities: ['Hebbal', 'Yelahanka', 'Kalyan Nagar', 'Kammanahalli', 'Hennur', 'Vidyaranyapura', 'RT Nagar', 'Thanisandra', 'Sahakar Nagar', 'Jakkur', 'Mathikere', 'Sanjay Nagar']
-    },
-    {
-      title: 'West & Central Zone',
-      href: '/coverage/west-bangalore',
-      localities: ['Malleshwaram', 'Rajajinagar', 'Basaveshwaranagar', 'Vijayanagar', 'Richmond Town', 'Frazer Town', 'MG Road', 'Ulsoor', 'Sadashivnagar', 'Yeshwanthpur', 'Chamarajpet', 'Gandhinagar']
-    }
-  ];
 
   return (
     <div className="space-y-10 sm:space-y-16 pb-12 sm:pb-16 pt-4 sm:pt-8 bg-white text-stone-900">

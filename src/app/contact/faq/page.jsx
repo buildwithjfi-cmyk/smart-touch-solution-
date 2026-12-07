@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd';
 export const metadata = {
   alternates: { canonical: '/contact/faq' },
   title: 'Frequently Asked Questions & Support | Smart Touch Appliances Bangalore',
-  description: 'Find answers to common questions about appliance repair response times, inspection charges, estimates, and warranty. Call +91 99162 07964.',
+  description: 'Find answers to common questions about doorstep appliance repair, inspection charges, estimates and payment. Call +91 99162 07964.',
 };
 
 export default function FAQPage() {
@@ -14,7 +14,6 @@ export default function FAQPage() {
     { q: 'What payment methods do you accept?', a: 'We accept Cash, UPI (GPay, PhonePe, Paytm), Net Banking, and Credit/Debit cards upon service completion.' },
     { q: 'Is there an inspection charge?', a: 'Yes, a flat inspection charge of ₹199 applies for the technician visit and diagnosis of your appliance.' },
     { q: 'Will I know the repair cost before work starts?', a: 'Yes. Before taking up any work, we give you an estimate. The repair begins only after you approve it.' },
-    { q: 'What warranty do I get after a repair?', a: 'Every repair we complete comes with a 365-day warranty.' }
   ];
 
   // Built from the same questions shown on the page, as Google requires
@@ -42,7 +41,7 @@ export default function FAQPage() {
               Frequently Asked Questions
             </h1>
             <p className="text-stone-700 text-base sm:text-lg">
-              Everything you need to know about doorstep repairs, inspection charges, warranty, and Bangalore locality dispatch.
+              Everything you need to know about doorstep repairs, inspection charges, estimates and payment.
             </p>
           </div>
         </div>

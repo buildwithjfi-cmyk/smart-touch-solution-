@@ -7,7 +7,6 @@ const pages = [
   { path: '/services/washing-machine', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/services/refrigerator', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/services/ac-service', priority: 0.9, changeFrequency: 'monthly' },
-  { path: '/lg-service-bangalore', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/coverage', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/coverage/east-bangalore', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/coverage/north-bangalore', priority: 0.7, changeFrequency: 'monthly' },

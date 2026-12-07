@@ -33,7 +33,7 @@ export default function Navbar() {
   const usps = [
     { icon: '🏠', label: 'Doorstep Service' },
     { icon: '🔍', label: '₹199 Inspection' },
-    { icon: '🛡️', label: '365 Days Warranty' },
+    { icon: '📋', label: 'Estimate First' },
   ];
 
   return (
@@ -111,13 +111,6 @@ export default function Navbar() {
               </Link>
 
               <div className="absolute top-full left-0 w-72 bg-white border border-stone-200 rounded-2xl shadow-xl p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 space-y-1">
-                <Link href="/lg-service-bangalore" className="flex items-center gap-2.5 p-2.5 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-900 transition-colors text-xs font-bold border border-sky-200">
-                  <Award className="w-4 h-4 text-sky-700 shrink-0" />
-                  <div>
-                    <span className="block text-sky-900">LG Appliance Repair</span>
-                    <span className="text-[10px] font-semibold text-sky-700">Independent technicians • Error code fixes</span>
-                  </div>
-                </Link>
                 <Link href="/services/washing-machine" className="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <ApplianceIcon name="washer" className="w-6 h-6 shrink-0" />
                   <div>
@@ -135,8 +128,8 @@ export default function Navbar() {
                 <Link href="/services/ac-service" className="flex items-center gap-2.5 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <ApplianceIcon name="ac" className="w-6 h-6 shrink-0" />
                   <div>
-                    <span className="block">AC Service & Jet Wash</span>
-                    <span className="text-[10px] font-medium text-stone-600">High-Pressure Jet • Freon Gas</span>
+                    <span className="block">AC Service & Foam Jet Wash</span>
+                    <span className="text-[10px] font-medium text-stone-600">Foam Jet Service • Gas Refill</span>
                   </div>
                 </Link>
                 <div className="pt-1 border-t border-stone-100">
@@ -157,19 +150,19 @@ export default function Navbar() {
               <div className="absolute top-full left-0 w-64 bg-white border border-stone-200 rounded-2xl shadow-xl p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 space-y-1">
                 <Link href="/coverage/east-bangalore" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <MapPin className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>East Bangalore & IT Corridor</span>
+                  <span>East Bangalore</span>
                 </Link>
                 <Link href="/coverage/south-bangalore" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <MapPin className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>South Bangalore Hubs</span>
+                  <span>South Bangalore</span>
                 </Link>
                 <Link href="/coverage/north-bangalore" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <MapPin className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>North & Airport Zone</span>
+                  <span>North Bangalore</span>
                 </Link>
                 <Link href="/coverage/west-bangalore" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <MapPin className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>West & Central Zone</span>
+                  <span>West & Central Bangalore</span>
                 </Link>
                 <div className="pt-1 border-t border-stone-100">
                   <Link href="/coverage" className="block text-center text-xs font-bold text-sky-700 hover:underline p-1.5">
@@ -189,11 +182,11 @@ export default function Navbar() {
               <div className="absolute top-full left-0 w-60 bg-white border border-stone-200 rounded-2xl shadow-xl p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 space-y-1">
                 <Link href="/about" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <ShieldCheck className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>Company Mission & Story</span>
+                  <span>Who We Are & How We Work</span>
                 </Link>
                 <Link href="/about/pricing-policy" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
                   <HeartHandshake className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>Pricing & Warranty Policy</span>
+                  <span>Pricing Policy</span>
                 </Link>
               </div>
             </div>
@@ -284,10 +277,9 @@ export default function Navbar() {
               </button>
               {activeMobileDropdown === 'services' && (
                 <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/lg-service-bangalore" onClick={closeMenu} className="block px-2 py-3 text-sky-900 font-extrabold">LG Appliance Repair</Link>
                   <Link href="/services/washing-machine" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Washing Machine Repair</Link>
                   <Link href="/services/refrigerator" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">Refrigerator Repair</Link>
-                  <Link href="/services/ac-service" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">AC Service & Jet Wash</Link>
+                  <Link href="/services/ac-service" onClick={closeMenu} className="block px-2 py-3 text-stone-700 hover:text-sky-700">AC Service & Foam Jet Wash</Link>
                 </div>
               )}
             </div>
@@ -303,10 +295,10 @@ export default function Navbar() {
               </button>
               {activeMobileDropdown === 'coverage' && (
                 <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/coverage/east-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">East Bangalore & IT Corridor</Link>
-                  <Link href="/coverage/south-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">South Bangalore Hubs</Link>
-                  <Link href="/coverage/north-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">North & Airport Zone</Link>
-                  <Link href="/coverage/west-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">West & Central Zone</Link>
+                  <Link href="/coverage/east-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">East Bangalore</Link>
+                  <Link href="/coverage/south-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">South Bangalore</Link>
+                  <Link href="/coverage/north-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">North Bangalore</Link>
+                  <Link href="/coverage/west-bangalore" onClick={closeMenu} className="block px-2 py-3 text-stone-700">West & Central Bangalore</Link>
                 </div>
               )}
             </div>
@@ -322,8 +314,8 @@ export default function Navbar() {
               </button>
               {activeMobileDropdown === 'about' && (
                 <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/about" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Company Mission & Story</Link>
-                  <Link href="/about/pricing-policy" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Pricing & Warranty Policy</Link>
+                  <Link href="/about" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Who We Are & How We Work</Link>
+                  <Link href="/about/pricing-policy" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Pricing Policy</Link>
                 </div>
               )}
             </div>

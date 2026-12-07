@@ -10,6 +10,7 @@ const nextConfig = {
       { source: '/shop', destination: '/services', permanent: true },
       { source: '/shop/:path*', destination: '/services', permanent: true },
       { source: '/about/quality-inspection', destination: '/about/pricing-policy', permanent: true },
+      { source: '/lg-service-bangalore', destination: '/services', permanent: true },
     ];
   },
   outputFileTracingRoot: path.join(__dirname),

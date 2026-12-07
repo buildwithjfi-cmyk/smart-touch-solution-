@@ -14,22 +14,11 @@ export const metadata = {
 export default function ServicesPage() {
   const servicesList = [
     {
-      title: 'LG Appliance Repair',
-      icon: 'lg',
-      models: 'LG Direct Drive • Smart Inverter • Dual Inverter AC • NeoChef',
-      desc: 'Independent doorstep repair for LG home appliances. We fix OE, UE, dE and PE error codes, Direct Drive motor noise, and inverter AC and fridge faults.',
-      price: 'Inspection ₹199',
-      warranty: '365 Days Warranty After Repair',
-      href: '/lg-service-bangalore',
-      highlights: ['Error Code Fixes', 'Direct Drive Motors', 'Inverter Gas Refilling', 'Doorstep Service']
-    },
-    {
       title: 'Washing Machine Repair Service',
       icon: 'washer',
       models: 'Front Load • Top Load • Semi-Automatic',
       desc: 'Fix spinning motor failures, water leaks, drum noise, PCB electronics, and door latch locks across LG, Samsung, Bosch, IFB, and Siemens machines.',
       price: 'Inspection ₹199',
-      warranty: '365 Days Warranty After Repair',
       href: '/services/washing-machine',
       highlights: ['Motor & Bearing Replacement', 'Water Leakage & Gasket Seal', 'PCB Circuit Board Repairs', 'Deep Drum Descaling']
     },
@@ -39,7 +28,6 @@ export default function ServicesPage() {
       models: 'Single Door • Frost Free • Side-by-Side Inverter',
       desc: 'Doorstep repair for cooling loss, continuous running, compressor clicking, thermostat defects, and gas refilling.',
       price: 'Inspection ₹199',
-      warranty: '365 Days Warranty After Repair',
       href: '/services/refrigerator',
       highlights: ['Inverter Compressor Overhaul', 'R600a / R134a Gas Recharge', 'Defrost Timer & Thermostat Fix', 'Door Rubber Seal Replacement']
     },
@@ -47,11 +35,10 @@ export default function ServicesPage() {
       title: 'AC Service & Foam Jet Wash',
       icon: 'ac',
       models: 'Split AC • Window AC • Inverter PCB',
-      desc: 'High-pressure foam jet wash, Freon gas leak soldering, inverter motherboard repair, and water dripping fixes for better cooling.',
+      desc: 'Foam jet service, gas leak repair and refills, inverter PCB repair, and water dripping fixes for better cooling.',
       price: 'Inspection ₹199',
-      warranty: '365 Days Warranty After Repair',
       href: '/services/ac-service',
-      highlights: ['High-Pressure Jet Wash', 'Gas Leak Testing & Refill', 'Inverter PCB Module Repairs', 'Copper Pipe Brazing & Insulation']
+      highlights: ['Foam Jet Service', 'Gas Leak Testing & Refill', 'Inverter PCB Module Repairs', 'Copper Pipe Brazing & Insulation']
     },
   ];
 
@@ -95,11 +82,7 @@ export default function ServicesPage() {
             <div key={idx} className="glass-card glass-card-hover rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-stone-200 bg-white flex flex-col justify-between space-y-6">
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  {item.icon === 'lg' ? (
-                    <Award className="w-12 h-12 text-amber-600" aria-hidden="true" />
-                  ) : (
-                    <ApplianceIcon name={item.icon} className="w-12 h-12" />
-                  )}
+                  <ApplianceIcon name={item.icon} className="w-12 h-12" />
                   <span className="bg-sky-100 text-sky-900 border border-sky-300 font-extrabold text-xs px-3 py-1 rounded-full">
                     {item.price}
                   </span>
@@ -127,7 +110,7 @@ export default function ServicesPage() {
 
               <div className="pt-4 border-t border-stone-200 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <span className="text-xs text-emerald-700 font-bold flex items-center gap-1">
-                  <ShieldCheck className="w-4 h-4" /> {item.warranty}
+                  <CheckCircle2 className="w-4 h-4" /> Estimate before any work
                 </span>
 
                 <Link
@@ -148,7 +131,7 @@ export default function ServicesPage() {
         <AreaCheckerWidget />
       </section>
 
-      {/* Inspection, Estimate & Warranty */}
+      {/* Inspection & Estimate */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <ServicePromise />
       </section>

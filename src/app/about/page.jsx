@@ -12,7 +12,7 @@ import JsonLd from '@/components/JsonLd';
 export const metadata = {
   alternates: { canonical: '/about' },
   title: 'About Smart Touch Appliances | Doorstep Appliance Repair in Bangalore',
-  description: 'Smart Touch Appliances is an independent doorstep repair service for washing machines, refrigerators and ACs across Bengaluru. ₹199 inspection, estimate before work, 365 days warranty. Call +91 99162 07964.',
+  description: 'Smart Touch Appliances is an independent doorstep repair service for washing machines, refrigerators and ACs across Bengaluru. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
 };
 
 const SITE = 'https://www.smarttouchappliances.com';
@@ -33,7 +33,7 @@ const aboutSchema = {
 const promises = [
   { Icon: Search, label: '₹199 inspection' },
   { Icon: FileText, label: 'Estimate before work' },
-  { Icon: ShieldCheck, label: '365 days warranty' },
+  { Icon: Home, label: 'Repair at home' },
 ];
 
 const services = [
@@ -47,14 +47,13 @@ const steps = [
   { Icon: Home, title: 'A technician visits your home', desc: 'No need to carry the appliance anywhere. The repair happens at your doorstep.' },
   { Icon: Search, title: 'Inspection for ₹199', desc: 'The technician finds the exact fault. A flat ₹199 inspection charge covers the visit and diagnosis.' },
   { Icon: FileText, title: 'You approve the estimate', desc: 'You get a clear estimate before any work. Nothing is repaired until you say yes.' },
-  { Icon: Wrench, title: 'Repair with 365 days warranty', desc: 'We fix it with genuine spare parts. If the same problem comes back within a year, re-inspection is free.' },
+  { Icon: Wrench, title: 'Repair at your home', desc: 'The technician fixes it with genuine spare parts, and you pay once the job is done.' },
 ];
 
 const commitments = [
   'The price is agreed before the work starts.',
   'Genuine spare parts are used for repairs.',
-  'Every repair is covered by a 365 day warranty.',
-  'Free re-inspection if the same fault returns during the warranty.',
+  'You pay once the job is done.',
   'The repair is done at your home, in front of you.',
   'You can reach us directly by phone or WhatsApp.',
 ];
@@ -110,7 +109,7 @@ export default function AboutPage() {
               Appliance repair that comes <span className="text-sky-700">to your home</span>
             </h1>
             <p className="text-stone-700 text-base sm:text-xl leading-relaxed">
-              Smart Touch Appliances is an independent company providing doorstep appliance repair in Bengaluru. Our technicians repair washing machines, refrigerators and ACs at your home, tell you the price before they start, and stand behind every repair for a full year.
+              Smart Touch Appliances is an independent company providing doorstep appliance repair in Bengaluru. Our technicians repair washing machines, refrigerators and ACs at your home, and tell you the price before they start.
             </p>
             <ul className="flex flex-wrap gap-2">
               {promises.map(({ Icon, label }) => (
@@ -158,7 +157,7 @@ export default function AboutPage() {
             ))}
           </ul>
           <Link href="/about/pricing-policy" className="inline-flex items-center gap-1 text-sm font-bold text-sky-700 hover:underline">
-            Read our pricing &amp; warranty policy <ChevronRight className="w-4 h-4" aria-hidden="true" />
+            Read our pricing policy <ChevronRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </aside>
       </section>

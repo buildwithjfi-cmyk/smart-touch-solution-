@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from 'react';
-import { Phone, Home, ClipboardCheck, Wrench, ShieldCheck, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
+import { Phone, Home, ClipboardCheck, Wrench, ShieldCheck, CheckCircle2, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 
 const AUTOPLAY_MS = 2000;       // time on each step
 const RESUME_AFTER_MS = 8000;   // wait after the visitor touches it before moving again
@@ -78,14 +78,12 @@ function StepArt({ name }) {
           </g>
         </svg>
       );
-    case 'warranty':
+    case 'done':
     default:
       return (
         <svg {...common}>
-          <path d="M48 6 L74 16 V38 C74 56 62 67 48 74 C34 67 22 56 22 38 V16 Z" />
-          <path d="M36 39 l8 8 l16 -16" stroke={ACCENT} strokeWidth="4" />
-          <rect x="82" y="44" width="32" height="22" rx="6" />
-          <text x="98" y="59.5" textAnchor="middle" fontSize="12" fontWeight="800" fill="currentColor" stroke="none" fontFamily="system-ui, sans-serif">365</text>
+          <circle cx="60" cy="40" r="30" />
+          <path d="M46 41 l10 10 l19 -20" stroke={ACCENT} strokeWidth="4" />
         </svg>
       );
   }
@@ -146,10 +144,10 @@ const steps = [
     desc: 'Your appliance is repaired at your doorstep using genuine spare parts.',
   },
   {
-    art: 'warranty',
-    icon: ShieldCheck,
-    title: '365 Days Warranty',
-    desc: 'Every repair is covered for a full year after it is done.',
+    art: 'done',
+    icon: CheckCircle2,
+    title: 'Back to Normal',
+    desc: 'Your appliance is working again, and you pay once the job is done.',
   },
 ];
 

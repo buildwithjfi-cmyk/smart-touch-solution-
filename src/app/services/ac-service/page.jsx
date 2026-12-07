@@ -4,7 +4,7 @@ import ServicePageLayout from '@/components/ServicePageLayout';
 export const metadata = {
   alternates: { canonical: '/services/ac-service' },
   title: 'AC Servicing & Gas Leak Refill Bangalore | Split & Window AC Repair',
-  description: 'High pressure jet wash AC cleaning and Freon gas leak repair in Bangalore. Daikin, LG, Voltas & Samsung AC service at your doorstep. Call +91 99162 07964.',
+  description: 'Foam jet AC servicing, gas leak repair and refills in Bangalore. Daikin, LG, Voltas & Samsung AC service at your doorstep. Call +91 99162 07964.',
 };
 
 const problems = [
@@ -58,10 +58,6 @@ const faqs = [
   {
     q: 'How much does AC repair cost?',
     a: 'The inspection visit is a flat ₹199. After finding the fault, the technician gives you an estimate for the repair, and work starts only after you approve it.',
-  },
-  {
-    q: 'Is the repair covered by a warranty?',
-    a: 'Yes. Every repair we complete is covered by a 365-day warranty.',
   },
 ];
 

@@ -33,7 +33,7 @@ const sections = [
     title: 'How we use your information',
     list: [
       'To respond to your enquiry, schedule a technician visit and carry out the repair.',
-      'To give you an estimate, keep a record of the work done and honour our warranty.',
+      'To give you an estimate, and keep a record of the work done.',
       'To contact you about your booking or a follow-up on the same repair.',
       'To understand how visitors use our website and to measure how well our Google ads work, so we can improve both.',
     ],
@@ -56,7 +56,7 @@ const sections = [
   {
     title: 'How long we keep it',
     body: [
-      'We keep booking and repair details for as long as we need them to provide the service and the 365 day warranty, and for any longer period the law requires (for example, for accounts and tax). We then delete them. Google keeps analytics data for the period set in our Google Analytics account.',
+      'We keep booking and repair details for as long as we need them to provide the service and answer questions about it, and for any longer period the law requires (for example, for accounts and tax). We then delete them. Google keeps analytics data for the period set in our Google Analytics account.',
     ],
   },
   {
@@ -128,7 +128,7 @@ export default function PrivacyPolicyPage() {
             <a href={`mailto:${EMAIL}`} className="font-bold text-sky-700 hover:underline">{EMAIL}</a>
           </p>
           <p className="text-stone-700">
-            See also our <Link href="/about/pricing-policy" className="font-bold text-sky-700 hover:underline">Pricing &amp; Warranty Policy</Link>.
+            See also our <Link href="/about/pricing-policy" className="font-bold text-sky-700 hover:underline">Pricing Policy</Link>.
           </p>
         </div>
       </section>
