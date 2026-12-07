@@ -93,7 +93,7 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-stone-700 text-sm leading-relaxed">
-            Smart Touch Appliances (`www.smarttouchappliances.com`) provides doorstep home appliance repair across Bangalore for washing machines, fridges and ACs with a ₹199 inspection charge and an estimate before any work.
+            Smart Touch Appliances is an independent company providing doorstep repair for washing machines, fridges and ACs across Bangalore, with a ₹199 inspection charge and an estimate before any work.
           </p>
 
           <div className="space-y-2 pt-2 text-xs">
@@ -180,7 +180,7 @@ export default function Footer() {
       {/* Copyright Bar */}
       <div className="border-t border-stone-200 bg-stone-200/60 py-6 px-4 text-center text-xs text-stone-700">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
-          <p>© {new Date().getFullYear()} Smart Touch Appliances (www.smarttouchappliances.com). All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Smart Touch Appliances. All rights reserved.</p>
           <nav aria-label="Policies" className="flex flex-wrap justify-center gap-x-4 gap-y-1">
             <Link href="/privacy-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Privacy Policy</Link>
             <Link href="/about/pricing-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Pricing Policy</Link>

@@ -11,8 +11,8 @@ export const metadata = {
   description: 'Smart Touch Appliances provides doorstep washing machine, fridge and AC repair services across Bangalore. ₹199 inspection charge and an estimate before any work. Call +91 99162 07964.',
   keywords: 'Smart Touch Appliances, washing machine repair bangalore, fridge repair bangalore, AC repair bangalore, appliance repair bangalore, smarttouchappliances.com',
   openGraph: {
-    title: 'Smart Touch Appliances - Bangalore Home Appliance Solutions',
-    description: 'Doorstep Washing Machine, Fridge & AC Repair in Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
+    title: 'Washing Machine, Fridge & AC Repair in Bangalore | Smart Touch Appliances',
+    description: 'Doorstep washing machine, fridge and AC repair across Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
     url: 'https://www.smarttouchappliances.com',
     siteName: 'Smart Touch Appliances',
     locale: 'en_IN',
@@ -20,8 +20,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary',
-    title: 'Smart Touch Appliances - Bangalore Home Appliance Solutions',
-    description: 'Doorstep Washing Machine, Fridge & AC Repair in Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
+    title: 'Washing Machine, Fridge & AC Repair in Bangalore | Smart Touch Appliances',
+    description: 'Doorstep washing machine, fridge and AC repair across Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
   },
   // Favicons use /icon.svg, a bolder version of the logo that stays readable at tab size.
   // Bump ?v= whenever the icon changes so browsers fetch the new file instead of a cached one.

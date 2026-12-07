@@ -10,8 +10,8 @@ import JsonLd from '@/components/JsonLd';
 
 export const metadata = {
   alternates: { canonical: '/' },
-  title: 'Smart Touch Appliances | Doorstep Appliance Repair Bangalore',
-  description: 'Doorstep repair for Washing Machines, Fridges & ACs in Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
+  title: 'Washing Machine, Fridge & AC Repair in Bangalore | Smart Touch Appliances',
+  description: 'Doorstep washing machine, fridge and AC repair across Bangalore. ₹199 inspection and an estimate before any work. Call +91 99162 07964.',
 };
 
 const SITE = 'https://www.smarttouchappliances.com';
@@ -49,6 +49,18 @@ const businessSchema = {
       itemOffered: { '@type': 'Service', name, url: `${SITE}${path}`, areaServed: 'Bengaluru' },
     })),
   },
+};
+
+// Tells Google the site's name, shown above the page title in search results
+// (otherwise Google falls back to the domain). Must stay on the home page only.
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${SITE}/#website`,
+  name: 'Smart Touch Appliances',
+  alternateName: ['Smart Touch', 'SmartTouch Appliances'],
+  url: `${SITE}/`,
+  publisher: { '@id': `${SITE}/#business` },
 };
 
 export default function HomePage() {
@@ -202,7 +214,7 @@ export default function HomePage() {
       {/* Main Services Grid: one tappable card per appliance, single column on phones */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 space-y-6 sm:space-y-10">
         <div className="sm:text-center max-w-3xl sm:mx-auto space-y-1.5 sm:space-y-2">
-          <span className="text-xs font-bold text-sky-700 uppercase tracking-wider">Expert Doorstep Solutions</span>
+          <span className="text-xs font-bold text-sky-700 uppercase tracking-wider">Doorstep Repair</span>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-stone-900">Doorstep Appliance Repair Services</h2>
         </div>
 
@@ -280,6 +292,7 @@ export default function HomePage() {
       </section>
 
       {/* Last child so the page's space-y spacing doesn't push the hero down */}
+      <JsonLd data={websiteSchema} />
       <JsonLd data={businessSchema} />
     </div>
   );

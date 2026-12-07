@@ -4,7 +4,7 @@ import ServicePageLayout from '@/components/ServicePageLayout';
 export const metadata = {
   alternates: { canonical: '/services/refrigerator' },
   title: 'Refrigerator & Fridge Repair Bangalore | Single & Double Door Service',
-  description: 'Expert doorstep fridge repair in Bangalore. Cooling loss, gas refill, compressor replacement, thermostat fixes for LG, Samsung, Panasonic & Hitachi. Call +91 99162 07964.',
+  description: 'Independent doorstep fridge repair in Bangalore: cooling loss, gas refill, compressor and thermostat repairs for all major brands, including LG, Samsung and Whirlpool. Call +91 99162 07964.',
 };
 
 const problems = [

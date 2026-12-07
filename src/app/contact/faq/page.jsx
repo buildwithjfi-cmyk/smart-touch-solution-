@@ -11,7 +11,7 @@ export const metadata = {
 export default function FAQPage() {
   const faqs = [
     { q: 'Do you come to my home?', a: 'Yes. We provide doorstep service across Bangalore: our technician visits your home and repairs the appliance there.' },
-    { q: 'What payment methods do you accept?', a: 'We accept Cash, UPI (GPay, PhonePe, Paytm), Net Banking, and Credit/Debit cards upon service completion.' },
+    { q: 'What payment methods do you accept?', a: 'We accept cash, UPI (GPay, PhonePe, Paytm) and net banking once the job is done. We do not accept credit or debit cards.' },
     { q: 'Is there an inspection charge?', a: 'Yes, a flat inspection charge of ₹199 applies for the technician visit and diagnosis of your appliance.' },
     { q: 'Will I know the repair cost before work starts?', a: 'Yes. Before taking up any work, we give you an estimate. The repair begins only after you approve it.' },
   ];

@@ -18,7 +18,7 @@ const sections = [
   {
     title: 'Who we are',
     body: [
-      'Smart Touch Appliances (www.smarttouchappliances.com) is an independent company providing doorstep appliance repair in Bengaluru, Karnataka, India. We are not affiliated with, or authorised by, any appliance manufacturer. In this policy, "we", "us" and "our" mean Smart Touch Appliances.',
+      'Smart Touch Appliances is an independent company providing doorstep appliance repair in Bengaluru, Karnataka, India. We are not affiliated with, or authorised by, any appliance manufacturer. In this policy, "we", "us" and "our" mean Smart Touch Appliances.',
     ],
   },
   {

@@ -27,7 +27,7 @@ export default function BrandLogos() {
       </div>
 
       <p className="text-center text-[11px] text-stone-500">
-        Brand names are trademarks of their respective owners and are used only to describe the appliances we repair. Smart Touch Appliances is an independent repair service, not affiliated with or authorised by any manufacturer.
+        Brand names are trademarks of their respective owners and are used only to describe the appliances we repair. Smart Touch Appliances is an independent company, not affiliated with or authorised by any manufacturer.
       </p>
     </div>
   );
