@@ -4,7 +4,7 @@ import ServicePageLayout from '@/components/ServicePageLayout';
 export const metadata = {
   alternates: { canonical: '/services/washing-machine' },
   title: 'Washing Machine Repair Bangalore | Front Load & Top Load Service',
-  description: 'Independent doorstep washing machine repair in Bangalore: spin motor faults, water leaks, drum noise and PCB repairs for all major brands, including LG, Samsung and IFB. Call +91 99162 07964.',
+  description: 'Independent doorstep washing machine repair in Bangalore: spin motor faults, water leaks, drum noise and PCB repairs for all major brands. Call +91 99162 07964.',
 };
 
 const problems = [

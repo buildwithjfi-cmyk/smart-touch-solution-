@@ -4,7 +4,7 @@ import ServicePageLayout from '@/components/ServicePageLayout';
 export const metadata = {
   alternates: { canonical: '/services/ac-service' },
   title: 'AC Servicing & Gas Leak Refill Bangalore | Split & Window AC Repair',
-  description: 'Independent doorstep AC service in Bangalore: foam jet servicing, gas leak repair and refills for all major brands, including Daikin, LG and Voltas. Call +91 99162 07964.',
+  description: 'Independent doorstep AC service in Bangalore: foam jet servicing, gas leak repair and refills for all major brands. Call +91 99162 07964.',
 };
 
 const problems = [
