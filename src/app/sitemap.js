@@ -13,10 +13,7 @@ const pages = [
   { path: '/coverage/south-bangalore', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/coverage/west-bangalore', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/contact', priority: 0.7, changeFrequency: 'yearly' },
-  { path: '/contact/book-technician', priority: 0.7, changeFrequency: 'yearly' },
-  { path: '/contact/faq', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/about', priority: 0.5, changeFrequency: 'yearly' },
-  { path: '/about/pricing-policy', priority: 0.5, changeFrequency: 'yearly' },
   { path: '/privacy-policy', priority: 0.3, changeFrequency: 'yearly' },
 ];
 

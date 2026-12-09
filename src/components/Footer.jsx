@@ -183,7 +183,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} Smart Touch Appliances. All rights reserved.</p>
           <nav aria-label="Policies" className="flex flex-wrap justify-center gap-x-4 gap-y-1">
             <Link href="/privacy-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Privacy Policy</Link>
-            <Link href="/about/pricing-policy" className="hover:text-amber-700 underline-offset-2 hover:underline">Pricing Policy</Link>
+            <Link href="/about#pricing" className="hover:text-amber-700 underline-offset-2 hover:underline">Pricing Policy</Link>
           </nav>
         </div>
         <p className="max-w-7xl mx-auto mt-3 text-[11px] text-stone-600">

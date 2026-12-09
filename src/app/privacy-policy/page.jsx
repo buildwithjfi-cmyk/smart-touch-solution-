@@ -128,7 +128,7 @@ export default function PrivacyPolicyPage() {
             <a href={`mailto:${EMAIL}`} className="font-bold text-sky-700 hover:underline">{EMAIL}</a>
           </p>
           <p className="text-stone-700">
-            See also our <Link href="/about/pricing-policy" className="font-bold text-sky-700 hover:underline">Pricing Policy</Link>.
+            See also our <Link href="/about#pricing" className="font-bold text-sky-700 hover:underline">Pricing Policy</Link>.
           </p>
         </div>
       </section>

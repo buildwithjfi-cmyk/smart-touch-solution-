@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Phone, Wrench, Menu, X, ChevronDown, ShieldCheck, MapPin, HelpCircle, HeartHandshake, Award } from 'lucide-react';
+import { Phone, Menu, X, ChevronDown, MapPin } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import ApplianceIcon from '@/components/ApplianceIcon';
 
@@ -172,47 +172,13 @@ export default function Navbar() {
               </div>
             </div>
 
-            {/* About Us Dropdown */}
-            <div className="relative group py-2">
-              <Link href="/about" className="hover:text-sky-600 transition-colors flex items-center gap-1">
-                <span>About Us</span>
-                <ChevronDown className="w-4 h-4 text-stone-500 group-hover:rotate-180 transition-transform" />
-              </Link>
+            <Link href="/about" className="hover:text-sky-600 transition-colors py-2">
+              About Us
+            </Link>
 
-              <div className="absolute top-full left-0 w-60 bg-white border border-stone-200 rounded-2xl shadow-xl p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 space-y-1">
-                <Link href="/about" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
-                  <ShieldCheck className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>Who We Are & How We Work</span>
-                </Link>
-                <Link href="/about/pricing-policy" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
-                  <HeartHandshake className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>Pricing Policy</span>
-                </Link>
-              </div>
-            </div>
-
-            {/* Contact Dropdown */}
-            <div className="relative group py-2">
-              <Link href="/contact" className="hover:text-sky-600 transition-colors flex items-center gap-1">
-                <span>Contact</span>
-                <ChevronDown className="w-4 h-4 text-stone-500 group-hover:rotate-180 transition-transform" />
-              </Link>
-
-              <div className="absolute top-full left-0 w-60 bg-white border border-stone-200 rounded-2xl shadow-xl p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 space-y-1">
-                <Link href="/contact/book-technician" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
-                  <Wrench className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>Book Doorstep Technician</span>
-                </Link>
-                <Link href="/contact/faq" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
-                  <HelpCircle className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>Customer FAQ & Help Desk</span>
-                </Link>
-                <Link href="/contact" className="flex items-center gap-2 p-2.5 rounded-xl hover:bg-sky-50 hover:text-sky-800 transition-colors text-xs font-bold text-stone-800">
-                  <Phone className="w-4 h-4 text-sky-600 shrink-0" />
-                  <span>Contact Us</span>
-                </Link>
-              </div>
-            </div>
+            <Link href="/contact" className="hover:text-sky-600 transition-colors py-2">
+              Contact
+            </Link>
           </div>
 
           {/* Call-to-action Button */}
@@ -303,39 +269,8 @@ export default function Navbar() {
               )}
             </div>
 
-            {/* Mobile About Sub-Menu */}
-            <div>
-              <button
-                onClick={() => toggleMobileDropdown('about')}
-                className="w-full flex items-center justify-between text-stone-800 font-semibold px-3 py-3 hover:bg-stone-100 rounded-lg text-base"
-              >
-                <span>About Us</span>
-                <ChevronDown className={`w-4 h-4 transition-transform ${activeMobileDropdown === 'about' ? 'rotate-180' : ''}`} />
-              </button>
-              {activeMobileDropdown === 'about' && (
-                <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/about" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Who We Are & How We Work</Link>
-                  <Link href="/about/pricing-policy" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Pricing Policy</Link>
-                </div>
-              )}
-            </div>
-
-            {/* Mobile Contact Sub-Menu */}
-            <div>
-              <button
-                onClick={() => toggleMobileDropdown('contact')}
-                className="w-full flex items-center justify-between text-stone-800 font-semibold px-3 py-3 hover:bg-stone-100 rounded-lg text-base"
-              >
-                <span>Contact</span>
-                <ChevronDown className={`w-4 h-4 transition-transform ${activeMobileDropdown === 'contact' ? 'rotate-180' : ''}`} />
-              </button>
-              {activeMobileDropdown === 'contact' && (
-                <div className="pl-4 pr-2 py-1 text-sm font-semibold bg-stone-50 rounded-lg">
-                  <Link href="/contact/book-technician" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Book Doorstep Technician</Link>
-                  <Link href="/contact/faq" onClick={closeMenu} className="block px-2 py-3 text-stone-700">Customer FAQ & Help Desk</Link>
-                </div>
-              )}
-            </div>
+            <Link href="/about" onClick={closeMenu} className="block text-stone-800 font-semibold px-3 py-3 hover:bg-stone-100 rounded-lg text-base">About Us</Link>
+            <Link href="/contact" onClick={closeMenu} className="block text-stone-800 font-semibold px-3 py-3 hover:bg-stone-100 rounded-lg text-base">Contact</Link>
 
           </div>
         )}

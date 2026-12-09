@@ -7,6 +7,7 @@ import BrandLogos from '@/components/BrandLogos';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import ApplianceIcon from '@/components/ApplianceIcon';
 import JsonLd from '@/components/JsonLd';
+import Faq from '@/components/Faq';
 
 export const metadata = {
   alternates: { canonical: '/' },
@@ -289,6 +290,11 @@ export default function HomePage() {
       {/* Locality Coverage Checker Widget */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <AreaCheckerWidget />
+      </section>
+
+      {/* FAQ: the same questions as the contact page; the FAQ structured data lives here only */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6">
+        <Faq withSchema />
       </section>
 
       {/* Last child so the page's space-y spacing doesn't push the hero down */}
