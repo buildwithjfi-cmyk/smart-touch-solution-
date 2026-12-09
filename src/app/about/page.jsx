@@ -43,8 +43,6 @@ const zones = [
   { name: 'West & Central Bangalore', href: '/coverage/west-bangalore' },
 ];
 
-const brands = ['LG', 'Samsung', 'Bosch', 'IFB', 'Whirlpool', 'Panasonic', 'Siemens', 'Hitachi', 'Toshiba', 'Daikin', 'Voltas'];
-
 // How a repair works, step by step. This is also our pricing policy.
 const steps = [
   {
@@ -121,15 +119,7 @@ export default function AboutPage() {
             <p className="text-sm text-stone-600">We have no walk-in shop. Every repair is done at your home.</p>
           </div>
         </div>
-        <div className="space-y-2">
-          <h3 className="text-sm font-bold text-stone-900">Brands we repair</h3>
-          <ul className="flex flex-wrap gap-2">
-            {brands.map((b) => (
-              <li key={b} className="rounded-lg border border-stone-200 bg-stone-50 px-3.5 py-2 text-sm font-bold text-stone-700">{b}</li>
-            ))}
-          </ul>
-          <p className="text-xs text-stone-500">Brand names are trademarks of their respective owners and are used only to describe the appliances we repair.</p>
-        </div>
+        <p className="text-stone-700">We repair appliances from all major brands.</p>
       </section>
 
       {/* 3. How a repair works = pricing policy (footer "Pricing Policy" links to #pricing) */}

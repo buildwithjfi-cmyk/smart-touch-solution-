@@ -58,7 +58,6 @@ export default function ServicePageLayout({
   title,         // h1 before the highlighted "in Bangalore"
   intro,
   types,         // model types covered, e.g. ['Front load', 'Top load']
-  brands,        // brand names, shown as plain text (no manufacturer logos)
   problems,      // [{ Icon, title, symptom, fix }]
   faqs,          // [{ q, a }]
   whatsappText,
@@ -161,16 +160,9 @@ export default function ServicePageLayout({
                 ))}
               </ul>
 
-              <div className="border-t border-stone-200 pt-4 space-y-3">
-                <p className="text-xs font-bold uppercase tracking-wider text-stone-600">Brands we repair</p>
-                <ul className="grid grid-cols-3 gap-2">
-                  {brands.map((b) => (
-                    <li key={b} className="h-11 rounded-lg border border-stone-200 bg-white flex items-center justify-center px-2">
-                      <span className="text-sm font-bold tracking-tight text-stone-700">{b}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <p className="border-t border-stone-200 pt-4 text-sm text-stone-700">
+                We repair {lowerName === 'AC' ? 'ACs' : `${lowerName}s`} from all major brands.
+              </p>
             </div>
           </div>
         </div>

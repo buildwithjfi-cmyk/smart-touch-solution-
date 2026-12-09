@@ -71,7 +71,6 @@ export default function ACServicePage() {
       title="AC Service & Repair"
       intro="Our technician comes to your home for foam jet service, gas leak repair and refills, and inverter PCB repair for split and window ACs."
       types={['Split AC', 'Window AC', 'Inverter AC', 'Non-inverter AC']}
-      brands={['Daikin', 'LG', 'Voltas', 'Samsung', 'Hitachi', 'Panasonic']}
       problems={problems}
       faqs={faqs}
       whatsappText="Hi Smart Touch Appliances, I need AC service"

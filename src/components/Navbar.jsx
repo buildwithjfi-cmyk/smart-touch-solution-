@@ -39,7 +39,7 @@ export default function Navbar() {
   return (
     <>
     {/* USP bar: visible on every screen size; scrolls away so only the menu stays pinned */}
-    {/* Top bar in LG grey (#6B6B6B); white text is 5.3:1 contrast */}
+    {/* Top bar in grey (#6B6B6B); white text is 5.3:1 contrast */}
     <div data-track="top_bar" className="bg-[#6B6B6B] text-white px-4 py-1.5 sm:py-2">
       <div className="max-w-7xl mx-auto flex items-center justify-center lg:justify-between gap-4">
         <ul className="flex flex-wrap justify-center items-center gap-x-3 sm:gap-x-6 gap-y-1 text-[11px] sm:text-sm font-semibold" aria-label="Why choose Smart Touch">

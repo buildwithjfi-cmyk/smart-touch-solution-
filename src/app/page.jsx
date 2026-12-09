@@ -3,7 +3,6 @@ import { Phone, CheckCircle2, ChevronRight, Search, FileText, ShieldCheck, Home 
 import HeroCarousel from '@/components/HeroCarousel';
 import AreaCheckerWidget from '@/components/AreaCheckerWidget';
 import HowWeWork from '@/components/HowWeWork';
-import BrandLogos from '@/components/BrandLogos';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import ApplianceIcon from '@/components/ApplianceIcon';
 import JsonLd from '@/components/JsonLd';
@@ -155,7 +154,7 @@ export default function HomePage() {
                 </ul>
               </div>
 
-              {/* Pricing promise: desktop only here; phones and tablets show it under the brand ticker */}
+              {/* Pricing promise: desktop only here; phones and tablets show it under the hero */}
               <ul className="hidden lg:flex gap-5">
                 {promises.map(({ Icon, label }) => (
                   <li key={label} className="flex items-center gap-1.5 text-sm font-semibold text-stone-900">
@@ -190,12 +189,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Brands we repair: logo ticker */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6">
-        <BrandLogos />
-      </section>
-
-      {/* Pricing promise for phones and tablets, right under the brand ticker */}
+      {/* Pricing promise for phones and tablets, right under the hero */}
       <section className="lg:hidden !mt-6 max-w-7xl mx-auto px-4 sm:px-6" aria-label="Our promise">
         <ul className="grid grid-cols-3 gap-2 sm:gap-3 text-center">
           {promises.map(({ Icon, label }) => (
@@ -217,6 +211,7 @@ export default function HomePage() {
         <div className="sm:text-center max-w-3xl sm:mx-auto space-y-1.5 sm:space-y-2">
           <span className="text-xs font-bold text-sky-700 uppercase tracking-wider">Doorstep Repair</span>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-stone-900">Doorstep Appliance Repair Services</h2>
+          <p className="text-stone-700 text-sm sm:text-base">We repair washing machines, fridges and ACs from all major brands.</p>
         </div>
 
         <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-5">

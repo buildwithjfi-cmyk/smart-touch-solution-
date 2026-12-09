@@ -71,7 +71,6 @@ export default function RefrigeratorRepairPage() {
       title="Fridge Repair"
       intro="Our technician comes to your home and repairs single door, double door and side-by-side fridges, including gas refilling, with genuine spare parts."
       types={['Single door', 'Double door', 'Frost free', 'Side-by-side', 'Inverter']}
-      brands={['LG', 'Samsung', 'Whirlpool', 'Panasonic', 'Hitachi', 'Bosch']}
       problems={problems}
       faqs={faqs}
       whatsappText="Hi Smart Touch Appliances, I need fridge repair"

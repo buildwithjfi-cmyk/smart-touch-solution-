@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: 'Which washing machine brands do you repair?',
-    a: 'We repair all major brands including LG, Samsung, Bosch, IFB, Siemens, Whirlpool and Panasonic.',
+    a: 'We repair washing machines from all major brands.',
   },
   {
     q: 'How much does washing machine repair cost?',
@@ -71,7 +71,6 @@ export default function WashingMachineRepairPage() {
       title="Washing Machine Repair"
       intro="Our technician comes to your home and repairs front load and top load washing machines on the spot, with genuine spare parts."
       types={['Front load', 'Top load', 'Washer dryer']}
-      brands={['LG', 'Samsung', 'Bosch', 'IFB', 'Siemens', 'Panasonic']}
       problems={problems}
       faqs={faqs}
       whatsappText="Hi Smart Touch Appliances, I need washing machine repair"

@@ -187,7 +187,7 @@ export default function Footer() {
           </nav>
         </div>
         <p className="max-w-7xl mx-auto mt-3 text-[11px] text-stone-600">
-          Smart Touch Appliances is an independent company and is not affiliated with, or authorised by, any appliance manufacturer. Brand names are trademarks of their respective owners.
+          Smart Touch Appliances is an independent company that repairs appliances from all major brands. We are not affiliated with, or authorised by, any appliance manufacturer.
         </p>
       </div>
     </footer>
