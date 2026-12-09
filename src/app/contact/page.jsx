@@ -3,6 +3,7 @@ import { Phone, Mail, MapPin } from 'lucide-react';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import BookingForm from '@/components/BookingForm';
 import Faq from '@/components/Faq';
+import SectionHeading from '@/components/SectionHeading';
 
 // The one contact page: how to reach us, the booking form and the FAQ.
 // /contact/book-technician and /contact/faq redirect here (next.config.js).
@@ -46,23 +47,22 @@ const channels = [
 
 export default function ContactPage() {
   return (
-    <div className="space-y-12 sm:space-y-16 pb-12 sm:pb-16 pt-4 sm:pt-8 bg-white text-stone-900">
-      {/* Intro */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="max-w-3xl space-y-3">
-          <span className="text-xs font-bold text-sky-700 uppercase tracking-wider">Contact us</span>
-          <h1 className="text-3xl sm:text-5xl font-black text-stone-900 tracking-tight leading-tight">
-            Book a doorstep repair
-          </h1>
-          <p className="text-stone-700 text-base sm:text-lg leading-relaxed">
-            Call, WhatsApp or email us, or send a booking with the form below. A technician visits your home, inspects the appliance for ₹199 and gives you an estimate before any work.
-          </p>
-        </div>
-      </section>
+    <div className="pb-12 sm:pb-16 bg-white text-stone-900">
+      {/* 1. Page header */}
+      <header className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 sm:pt-10 pb-8 sm:pb-10 space-y-4">
+        <span className="block text-xs font-bold text-sky-700 uppercase tracking-wider">Contact us</span>
+        <h1 className="max-w-3xl text-3xl sm:text-5xl font-black text-stone-900 tracking-tight leading-tight">
+          Book a doorstep repair
+        </h1>
+        <p className="max-w-3xl text-stone-700 text-base sm:text-lg leading-relaxed">
+          Call, WhatsApp or email us, or send a booking with the form below. A technician visits your home, inspects the appliance for ₹199 and gives you an estimate before any work.
+        </p>
+      </header>
 
-      {/* Ways to reach us + booking form */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div data-track="contact_channels" className="lg:col-span-5 space-y-3">
+      {/* 2. Ways to reach us */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pb-12 sm:pb-16 space-y-6">
+        <SectionHeading eyebrow="Get in touch" title="Ways to reach us" />
+        <div data-track="contact_channels" className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-5xl">
           {channels.map(({ Icon, label, value, href, external, note }) => (
             <a
               key={label}
@@ -86,27 +86,33 @@ export default function ContactPage() {
             </span>
             <span>
               <span className="block text-xs font-bold uppercase tracking-wider text-stone-500">Where we work</span>
-              <span className="block font-bold text-stone-900">Doorstep service across Bengaluru</span>
+              <span className="block font-bold text-stone-900">Across Bengaluru</span>
               <span className="block text-sm text-stone-600 mt-0.5">
-                No walk-in shop: every repair is done at your home.{' '}
+                We have no walk-in shop and do every repair at your home.{' '}
                 <Link href="/coverage" className="font-bold text-sky-700 hover:underline">Check your area</Link>
               </span>
             </span>
           </div>
         </div>
+      </section>
 
-        <div id="book" className="scroll-mt-24 lg:col-span-7 rounded-2xl sm:rounded-3xl border border-stone-200 bg-white p-5 sm:p-8 space-y-5">
-          <div>
-            <h2 className="text-2xl font-bold text-stone-900">Book a visit</h2>
-            <p className="text-sm text-stone-600">Fill in your details and we will call you to fix a time.</p>
+      {/* 3. Booking form (/contact/book-technician redirects to #book) */}
+      <section id="book" className="scroll-mt-24 bg-stone-50 border-y border-stone-200 py-12 sm:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-6">
+          <SectionHeading
+            eyebrow="Book online"
+            title="Book a visit"
+            intro="Fill in your details and send them to us on WhatsApp. We will call you to fix a time."
+          />
+          <div className="max-w-3xl rounded-2xl sm:rounded-3xl border border-stone-200 bg-white p-5 sm:p-8">
+            <BookingForm />
           </div>
-          <BookingForm />
         </div>
       </section>
 
-      {/* FAQ (the old /contact/faq page) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6">
-        <Faq title="Before you book" />
+      {/* 4. FAQ (/contact/faq redirects to #faq) */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16">
+        <Faq title="Before you book" align="left" />
       </section>
     </div>
   );

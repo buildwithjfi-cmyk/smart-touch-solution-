@@ -33,11 +33,11 @@ export const faqs = [
   },
   {
     q: 'Do you use genuine spare parts?',
-    a: 'Yes. We use genuine spare parts for repairs.',
+    a: 'Yes, we use genuine spare parts.',
   },
   {
     q: 'Are you an authorised service centre for any brand?',
-    a: 'No. Smart Touch Appliances is an independent company, not affiliated with or authorised by any manufacturer. If your appliance is still under the manufacturer’s warranty, contact the manufacturer first, because a repair by anyone else may affect that warranty.',
+    a: "No. Smart Touch Appliances is an independent company, not affiliated with or authorised by any manufacturer. If your appliance is still under the manufacturer's warranty, contact the manufacturer first, because a repair by anyone else may affect that warranty.",
   },
   {
     q: 'How do I book a technician?',
@@ -56,12 +56,14 @@ const faqSchema = {
   })),
 };
 
-export default function Faq({ withSchema = false, id = 'faq', title = 'Frequently asked questions' }) {
+// align="left" lines the heading and list up with the page's other sections (contact page).
+export default function Faq({ withSchema = false, id = 'faq', title = 'Frequently asked questions', align = 'center' }) {
+  const left = align === 'left';
   return (
-    <div id={id} className="scroll-mt-24 max-w-3xl mx-auto space-y-5">
+    <div id={id} className={`scroll-mt-24 max-w-3xl space-y-5 ${left ? '' : 'mx-auto'}`}>
       {withSchema && <JsonLd data={faqSchema} />}
-      <div className="text-center space-y-2">
-        <span className="text-xs font-bold text-sky-700 uppercase tracking-wider">FAQ</span>
+      <div className={`space-y-2 ${left ? '' : 'text-center'}`}>
+        <span className="block text-xs font-bold text-sky-700 uppercase tracking-wider">FAQ</span>
         <h2 className="text-2xl sm:text-3xl font-black text-stone-900 tracking-tight">{title}</h2>
       </div>
       <div className="divide-y divide-stone-200 border-y border-stone-200">
